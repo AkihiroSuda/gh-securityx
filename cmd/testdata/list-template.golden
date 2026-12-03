@@ -1,0 +1,10 @@
+$ gh securityx list --json ghsa_id,summary --template {{range .}}{{tablerow .ghsa_id .summary}}{{end}}
+GHSA-fwq2-38hj-7wq6  Synthetic issue 0 in octo/demo
+GHSA-6v45-67p9-2m4x  Synthetic issue 1 in octo/demo
+GHSA-5rf4-9cm8-xcfp  Synthetic issue 2 in octo/demo
+GHSA-wqr7-g9r3-p9jf  Synthetic issue 3 in octo/demo
+GHSA-mp56-m8qr-f4x6  Synthetic issue 4 in octo/demo
+GHSA-cmg9-r7wh-cv4x  Synthetic issue 5 in octo/demo
+GHSA-5cvg-xc38-5rfp  Synthetic issue 6 in octo/demo
+GHSA-496f-4927-4hjm  Synthetic issue 7 in octo/demo
+--- stderr

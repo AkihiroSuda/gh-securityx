@@ -1,0 +1,19 @@
+$ gh securityx status
+
+Mirror: <ROOT>
+Last sync: less than a minute ago
+
+Advisories by state
+  octo/demo  triage 2  draft 2  published 2  closed 1  withdrawn 1
+
+Involving you (@alice)
+  GHSA-fwq2-38hj-7wq6  octo/demo  triage     reporter  Synthetic issue 0 in octo/demo
+  GHSA-mp56-m8qr-f4x6  octo/demo  withdrawn  reporter  Synthetic issue 4 in octo/demo
+
+In triage for more than 30 days
+  GHSA-cmg9-r7wh-cv4x  octo/demo  opened about 2 months ago  Synthetic issue 5 in octo/demo
+
+Gone upstream
+  None
+
+--- stderr

@@ -1,0 +1,3 @@
+$ gh securityx list -S no such text
+--- stderr
+No advisories match your search in octo/demo

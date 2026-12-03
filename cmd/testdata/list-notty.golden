@@ -1,0 +1,10 @@
+$ gh securityx list
+GHSA-fwq2-38hj-7wq6	triage	critical	Synthetic issue 0 in octo/demo	2026-06-15T12:00:00Z
+GHSA-6v45-67p9-2m4x	draft	high	Synthetic issue 1 in octo/demo	2026-06-04T14:00:00Z
+GHSA-5rf4-9cm8-xcfp	published	medium	Synthetic issue 2 in octo/demo	2026-05-24T16:00:00Z
+GHSA-wqr7-g9r3-p9jf	closed	low	Synthetic issue 3 in octo/demo	2026-05-13T18:00:00Z
+GHSA-mp56-m8qr-f4x6	withdrawn		Synthetic issue 4 in octo/demo	2026-05-02T16:00:00Z
+GHSA-cmg9-r7wh-cv4x	triage	critical	Synthetic issue 5 in octo/demo	2026-04-21T18:00:00Z
+GHSA-5cvg-xc38-5rfp	draft	high	Synthetic issue 6 in octo/demo	2026-04-10T20:00:00Z
+GHSA-496f-4927-4hjm	published	medium	Synthetic issue 7 in octo/demo	2026-03-30T22:00:00Z
+--- stderr

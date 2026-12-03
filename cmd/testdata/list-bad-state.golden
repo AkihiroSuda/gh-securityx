@@ -1,0 +1,19 @@
+$ gh securityx list -s open
+--- stderr
+invalid state "open": valid states are triage, draft, published, closed, withdrawn, all
+
+Usage:  gh securityx list [flags]
+
+Flags:
+      --dir string               Mirror root (default: $GH_SECURITYX_DIR, $XDG_DATA_HOME/gh-securityx or ~/.local/share/gh-securityx)
+  -q, --jq expression            Filter JSON output using a jq expression
+      --json fields              Output JSON with the specified fields
+  -L, --limit int                Maximum number of advisories to fetch (default 30)
+      --offline[=true|false]     Read from the local mirror instead of the API
+      --org organization         List the advisories of every repository in an organization
+  -R, --repo [HOST/]OWNER/REPO   Select another repository using the [HOST/]OWNER/REPO format
+  -S, --search query             Search summary and description for a query (substring match)
+      --severity strings         Filter by severity: {critical|high|medium|low|none}
+  -s, --state strings            Filter by state: {triage|draft|published|closed|withdrawn|all} (default all)
+  -t, --template string          Format JSON output using a Go template; see "gh help formatting"
+  -w, --web[=true|false]         List advisories in the web browser

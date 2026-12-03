@@ -1,0 +1,31 @@
+$ gh securityx view GHSA-fwq2-38hj-7wq6 -c
+Synthetic issue 0 in octo/demo GHSA-fwq2-38hj-7wq6
+Triage • critical (5.0) • alice opened about 1 month ago • 2 comments
+Repository: octo/demo
+CVE: CVE-2026-09960
+CWEs: CWE-20
+People: alice (reporter), bob (collaborator)
+
+
+  ### Impact                                                                                      
+                                                                                                  
+  Synthetic description 0.                                                                        
+                                                                                                  
+  ### Patches                                                                                     
+                                                                                                  
+  None.                                                                                           
+
+
+bob (Collaborator) • about 29 days ago
+
+  Synthetic **comment** number 1.                                                                 
+
+
+bob (Collaborator) • about 29 days ago
+
+  Synthetic **comment** number 2.                                                                 
+
+
+
+View this advisory on GitHub: https://github.com/octo/demo/security/advisories/GHSA-fwq2-38hj-7wq6
+--- stderr

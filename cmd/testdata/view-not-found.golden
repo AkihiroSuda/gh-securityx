@@ -1,0 +1,3 @@
+$ gh securityx view GHSA-2222-3333-4444
+--- stderr
+HTTP 404: Not Found (<API>/repos/octo/demo/security-advisories/GHSA-2222-3333-4444)

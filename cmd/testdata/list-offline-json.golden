@@ -1,0 +1,8 @@
+$ gh securityx list --offline -L 1 --json ghsa_id,local_path
+[
+  {
+    "ghsa_id": "GHSA-fwq2-38hj-7wq6",
+    "local_path": "<ROOT>/github.com/octo/demo/advisories/GHSA-fwq2-38hj-7wq6"
+  }
+]
+--- stderr

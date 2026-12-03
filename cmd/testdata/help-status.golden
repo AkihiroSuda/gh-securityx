@@ -1,0 +1,30 @@
+$ gh securityx status --help
+Show a summary of the local mirror: advisory counts by state for each
+repository, the advisories that credit you or list you as a collaborator,
+advisories that have been in triage for too long, the number of
+advisories that disappeared upstream, and the time of the last sync.
+
+status reads only the mirror; it makes no API requests.
+
+USAGE
+  gh securityx status [flags]
+
+FLAGS
+      --dir string               Mirror root (default: $GH_SECURITYX_DIR, $XDG_DATA_HOME/gh-securityx or ~/.local/share/gh-securityx)
+  -R, --repo [HOST/]OWNER/REPO   Only show the repository in the [HOST/]OWNER/REPO format
+      --stale string             Age after which an advisory in triage is stale (default "30d")
+      --user login               Show advisories involving this login (default: the authenticated user)
+
+INHERITED FLAGS
+  --help[=true|false]   Show help for command
+
+EXAMPLES
+  $ gh securityx status
+  $ gh securityx status --stale 14d
+  $ gh securityx status -R owner/repo --user octocat
+
+LEARN MORE
+  Read about output formatting with `gh help formatting`.
+  Learn about exit codes using `gh help exit-codes`.
+  Mirror layout and security notes: https://github.com/AkihiroSuda/gh-securityx#readme
+--- stderr

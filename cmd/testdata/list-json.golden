@@ -1,0 +1,18 @@
+$ gh securityx list -L 2 --json ghsa_id,state,severity,comment_count,repo
+[
+  {
+    "comment_count": 2,
+    "ghsa_id": "GHSA-fwq2-38hj-7wq6",
+    "repo": "octo/demo",
+    "severity": "critical",
+    "state": "triage"
+  },
+  {
+    "comment_count": 0,
+    "ghsa_id": "GHSA-6v45-67p9-2m4x",
+    "repo": "octo/demo",
+    "severity": "high",
+    "state": "draft"
+  }
+]
+--- stderr

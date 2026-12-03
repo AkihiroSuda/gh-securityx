@@ -1,0 +1,8 @@
+$ gh securityx list -L 2 -s triage,draft
+
+Showing 2 advisories in octo/demo
+
+ID                   STATE   SEVERITY  SUMMARY                         UPDATED
+GHSA-fwq2-38hj-7wq6  triage  critical  Synthetic issue 0 in octo/demo  about 1 month ago
+GHSA-6v45-67p9-2m4x  draft   high      Synthetic issue 1 in octo/demo  about 1 month ago
+--- stderr

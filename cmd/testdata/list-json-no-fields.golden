@@ -1,0 +1,33 @@
+$ gh securityx list --json
+--- stderr
+Specify one or more comma-separated fields for `--json`:
+  author
+  closed_at
+  collaborating_teams
+  collaborating_users
+  comment_count
+  created_at
+  credits
+  credits_detailed
+  cve_id
+  cvss
+  cvss_severities
+  cwe_ids
+  cwes
+  description
+  ghsa_id
+  html_url
+  identifiers
+  local_path
+  private_fork
+  published_at
+  publisher
+  repo
+  severity
+  state
+  submission
+  summary
+  updated_at
+  url
+  vulnerabilities
+  withdrawn_at

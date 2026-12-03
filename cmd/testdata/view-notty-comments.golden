@@ -1,0 +1,35 @@
+$ gh securityx view https://github.com/octo/demo/security/advisories/GHSA-fwq2-38hj-7wq6 --comments
+---
+ghsa_id: GHSA-fwq2-38hj-7wq6
+state: triage
+severity: critical
+cvss_score: 5
+cwe_ids:
+  - CWE-20
+packages: []
+cve_id: CVE-2026-09960
+created_at: "2026-06-15T12:00:00Z"
+updated_at: "2026-06-15T12:00:00Z"
+url: https://github.com/octo/demo/security/advisories/GHSA-fwq2-38hj-7wq6
+---
+
+# Synthetic issue 0 in octo/demo
+
+### Impact
+Synthetic description 0.
+
+### Patches
+None.
+
+# Comments on GHSA-fwq2-38hj-7wq6
+
+## @bob (collaborator) — 2026-06-15T13:00:00Z
+
+Synthetic **comment** number 1.
+
+---
+
+## @bob (collaborator) — 2026-06-15T14:00:00Z
+
+Synthetic **comment** number 2.
+--- stderr

@@ -1,0 +1,3 @@
+$ gh securityx sync --json ghsa_id,change
+[]
+--- stderr

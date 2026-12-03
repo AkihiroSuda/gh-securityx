@@ -1,0 +1,655 @@
+github.com/
+github.com/_all/
+github.com/_all/by-cve/
+github.com/_all/by-cve/CVE-2026-03520 -> ../../octo-org/alpha/advisories/GHSA-5jmp-5rf4-q674
+github.com/_all/by-cve/CVE-2026-03523 -> ../../octo-org/alpha/advisories/GHSA-cfpx-jvph-6mw9
+github.com/_all/by-cve/CVE-2026-03526 -> ../../octo-org/alpha/advisories/GHSA-v4q2-3pxr-m4qj
+github.com/_all/by-cve/CVE-2026-03529 -> ../../octo-org/alpha/advisories/GHSA-8xr7-gq67-8hc3
+github.com/_all/by-cve/CVE-2026-05000 -> ../../solo/gamma/advisories/GHSA-7p5c-vgq2-f4hj
+github.com/_all/by-cve/CVE-2026-05003 -> ../../solo/gamma/advisories/GHSA-ph6m-8h2f-whcv
+github.com/_all/by-cve/CVE-2026-05006 -> ../../solo/gamma/advisories/GHSA-xc7w-qj7p-h238
+github.com/_all/by-cve/CVE-2026-05009 -> ../../solo/gamma/advisories/GHSA-c38x-2fg5-2fwh
+github.com/_all/by-cve/CVE-2026-05720 -> ../../octo-org/beta/advisories/GHSA-fw5c-7phr-3p5c
+github.com/_all/by-cve/CVE-2026-05723 -> ../../octo-org/beta/advisories/GHSA-wq6m-phj7-p5rv
+github.com/_all/by-cve/CVE-2026-05726 -> ../../octo-org/beta/advisories/GHSA-5c7w-5jvg-5jm4
+github.com/_all/by-cve/CVE-2026-05729 -> ../../octo-org/beta/advisories/GHSA-j78x-cm4x-j38h
+github.com/_all/by-cve/CVE-2026-09999 -> ../../octo-org/alpha/advisories/GHSA-45c3-wqr3-w9cv
+github.com/_all/by-cve/CVE-2026-09999_GHSA-563w-qrv8-5j74 -> ../../octo-org/alpha/advisories/GHSA-563w-qrv8-5j74
+github.com/_all/by-cve/CVE-2026-09999_GHSA-6fwq-jf4x-j3wh -> ../../solo/gamma/advisories/GHSA-6fwq-jf4x-j3wh
+github.com/_all/by-cve/CVE-2026-09999_GHSA-cfwq-2mwq-cm89 -> ../../octo-org/beta/advisories/GHSA-cfwq-2mwq-cm89
+github.com/_all/by-cve/CVE-2026-09999_GHSA-fghr-fg56-v8hj -> ../../solo/gamma/advisories/GHSA-fghr-fg56-v8hj
+github.com/_all/by-cve/CVE-2026-09999_GHSA-mghj-vpq2-fw5j -> ../../octo-org/beta/advisories/GHSA-mghj-vpq2-fw5j
+github.com/_all/by-person/
+github.com/_all/by-person/alice/
+github.com/_all/by-person/alice/reporter/
+github.com/_all/by-person/alice/reporter/GHSA-563w-qrv8-5j74 -> ../../../../octo-org/alpha/advisories/GHSA-563w-qrv8-5j74
+github.com/_all/by-person/alice/reporter/GHSA-5jmp-5rf4-q674 -> ../../../../octo-org/alpha/advisories/GHSA-5jmp-5rf4-q674
+github.com/_all/by-person/alice/reporter/GHSA-7p5c-vgq2-f4hj -> ../../../../solo/gamma/advisories/GHSA-7p5c-vgq2-f4hj
+github.com/_all/by-person/alice/reporter/GHSA-92f8-9r3g-9r78 -> ../../../../octo-org/alpha/advisories/GHSA-92f8-9r3g-9r78
+github.com/_all/by-person/alice/reporter/GHSA-fghr-fg56-v8hj -> ../../../../solo/gamma/advisories/GHSA-fghr-fg56-v8hj
+github.com/_all/by-person/alice/reporter/GHSA-fw5c-7phr-3p5c -> ../../../../octo-org/beta/advisories/GHSA-fw5c-7phr-3p5c
+github.com/_all/by-person/alice/reporter/GHSA-m4x2-3g9c-7ghr -> ../../../../solo/gamma/advisories/GHSA-m4x2-3g9c-7ghr
+github.com/_all/by-person/alice/reporter/GHSA-mghj-vpq2-fw5j -> ../../../../octo-org/beta/advisories/GHSA-mghj-vpq2-fw5j
+github.com/_all/by-person/alice/reporter/GHSA-v8x2-fgx6-v45r -> ../../../../octo-org/beta/advisories/GHSA-v8x2-fgx6-v45r
+github.com/_all/by-person/bob/
+github.com/_all/by-person/bob/collaborator/
+github.com/_all/by-person/bob/collaborator/GHSA-563w-qrv8-5j74 -> ../../../../octo-org/alpha/advisories/GHSA-563w-qrv8-5j74
+github.com/_all/by-person/bob/collaborator/GHSA-5jmp-5rf4-q674 -> ../../../../octo-org/alpha/advisories/GHSA-5jmp-5rf4-q674
+github.com/_all/by-person/bob/collaborator/GHSA-7p5c-vgq2-f4hj -> ../../../../solo/gamma/advisories/GHSA-7p5c-vgq2-f4hj
+github.com/_all/by-person/bob/collaborator/GHSA-92f8-9r3g-9r78 -> ../../../../octo-org/alpha/advisories/GHSA-92f8-9r3g-9r78
+github.com/_all/by-person/bob/collaborator/GHSA-fghr-fg56-v8hj -> ../../../../solo/gamma/advisories/GHSA-fghr-fg56-v8hj
+github.com/_all/by-person/bob/collaborator/GHSA-fw5c-7phr-3p5c -> ../../../../octo-org/beta/advisories/GHSA-fw5c-7phr-3p5c
+github.com/_all/by-person/bob/collaborator/GHSA-m4x2-3g9c-7ghr -> ../../../../solo/gamma/advisories/GHSA-m4x2-3g9c-7ghr
+github.com/_all/by-person/bob/collaborator/GHSA-mghj-vpq2-fw5j -> ../../../../octo-org/beta/advisories/GHSA-mghj-vpq2-fw5j
+github.com/_all/by-person/bob/collaborator/GHSA-v8x2-fgx6-v45r -> ../../../../octo-org/beta/advisories/GHSA-v8x2-fgx6-v45r
+github.com/_all/by-person/bob/finder/
+github.com/_all/by-person/bob/finder/GHSA-2mgh-2fwq-6vw9 -> ../../../../solo/gamma/advisories/GHSA-2mgh-2fwq-6vw9
+github.com/_all/by-person/bob/finder/GHSA-45c3-wqr3-w9cv -> ../../../../octo-org/alpha/advisories/GHSA-45c3-wqr3-w9cv
+github.com/_all/by-person/bob/finder/GHSA-6fwq-jf4x-j3wh -> ../../../../solo/gamma/advisories/GHSA-6fwq-jf4x-j3wh
+github.com/_all/by-person/bob/finder/GHSA-6vgh-cmgh-2f89 -> ../../../../octo-org/beta/advisories/GHSA-6vgh-cmgh-2f89
+github.com/_all/by-person/bob/finder/GHSA-8xr7-gq67-8hc3 -> ../../../../octo-org/alpha/advisories/GHSA-8xr7-gq67-8hc3
+github.com/_all/by-person/bob/finder/GHSA-c38x-2fg5-2fwh -> ../../../../solo/gamma/advisories/GHSA-c38x-2fg5-2fwh
+github.com/_all/by-person/bob/finder/GHSA-cfwq-2mwq-cm89 -> ../../../../octo-org/beta/advisories/GHSA-cfwq-2mwq-cm89
+github.com/_all/by-person/bob/finder/GHSA-j78x-cm4x-j38h -> ../../../../octo-org/beta/advisories/GHSA-j78x-cm4x-j38h
+github.com/_all/by-person/bob/finder/GHSA-wh2v-8qjv-g5cv -> ../../../../octo-org/alpha/advisories/GHSA-wh2v-8qjv-g5cv
+github.com/_all/by-person/carol/
+github.com/_all/by-person/carol/coordinator/
+github.com/_all/by-person/carol/coordinator/GHSA-3w5c-fp52-3gqr -> ../../../../octo-org/alpha/advisories/GHSA-3w5c-fp52-3gqr
+github.com/_all/by-person/carol/coordinator/GHSA-52m4-5cfw-q638 -> ../../../../solo/gamma/advisories/GHSA-52m4-5cfw-q638
+github.com/_all/by-person/carol/coordinator/GHSA-5c7w-5jvg-5jm4 -> ../../../../octo-org/beta/advisories/GHSA-5c7w-5jvg-5jm4
+github.com/_all/by-person/carol/coordinator/GHSA-96m4-hj7p-hrm8 -> ../../../../octo-org/beta/advisories/GHSA-96m4-hj7p-hrm8
+github.com/_all/by-person/carol/coordinator/GHSA-mg9r-fwqr-fwqj -> ../../../../octo-org/alpha/advisories/GHSA-mg9r-fwqr-fwqj
+github.com/_all/by-person/carol/coordinator/GHSA-qjvg-5jvp-5j34 -> ../../../../solo/gamma/advisories/GHSA-qjvg-5jvp-5j34
+github.com/_all/by-person/carol/coordinator/GHSA-v4q2-3pxr-m4qj -> ../../../../octo-org/alpha/advisories/GHSA-v4q2-3pxr-m4qj
+github.com/_all/by-person/carol/coordinator/GHSA-xc7w-qj7p-h238 -> ../../../../solo/gamma/advisories/GHSA-xc7w-qj7p-h238
+github.com/_all/by-person/carol/coordinator/GHSA-xrvg-hjm8-q6m4 -> ../../../../octo-org/beta/advisories/GHSA-xrvg-hjm8-q6m4
+github.com/_all/by-person/dave.example/
+github.com/_all/by-person/dave.example/collaborator/
+github.com/_all/by-person/dave.example/collaborator/GHSA-3w5c-fp52-3gqr -> ../../../../octo-org/alpha/advisories/GHSA-3w5c-fp52-3gqr
+github.com/_all/by-person/dave.example/collaborator/GHSA-52m4-5cfw-q638 -> ../../../../solo/gamma/advisories/GHSA-52m4-5cfw-q638
+github.com/_all/by-person/dave.example/collaborator/GHSA-5c7w-5jvg-5jm4 -> ../../../../octo-org/beta/advisories/GHSA-5c7w-5jvg-5jm4
+github.com/_all/by-person/dave.example/collaborator/GHSA-96m4-hj7p-hrm8 -> ../../../../octo-org/beta/advisories/GHSA-96m4-hj7p-hrm8
+github.com/_all/by-person/dave.example/collaborator/GHSA-mg9r-fwqr-fwqj -> ../../../../octo-org/alpha/advisories/GHSA-mg9r-fwqr-fwqj
+github.com/_all/by-person/dave.example/collaborator/GHSA-qjvg-5jvp-5j34 -> ../../../../solo/gamma/advisories/GHSA-qjvg-5jvp-5j34
+github.com/_all/by-person/dave.example/collaborator/GHSA-v4q2-3pxr-m4qj -> ../../../../octo-org/alpha/advisories/GHSA-v4q2-3pxr-m4qj
+github.com/_all/by-person/dave.example/collaborator/GHSA-xc7w-qj7p-h238 -> ../../../../solo/gamma/advisories/GHSA-xc7w-qj7p-h238
+github.com/_all/by-person/dave.example/collaborator/GHSA-xrvg-hjm8-q6m4 -> ../../../../octo-org/beta/advisories/GHSA-xrvg-hjm8-q6m4
+github.com/_all/by-person/dave.example/remediation_developer/
+github.com/_all/by-person/dave.example/remediation_developer/GHSA-4527-ph6f-8qr3 -> ../../../../octo-org/beta/advisories/GHSA-4527-ph6f-8qr3
+github.com/_all/by-person/dave.example/remediation_developer/GHSA-cfpx-jvph-6mw9 -> ../../../../octo-org/alpha/advisories/GHSA-cfpx-jvph-6mw9
+github.com/_all/by-person/dave.example/remediation_developer/GHSA-j345-6vwq-j3wh -> ../../../../octo-org/alpha/advisories/GHSA-j345-6vwq-j3wh
+github.com/_all/by-person/dave.example/remediation_developer/GHSA-p9jv-wh6m-8qc3 -> ../../../../solo/gamma/advisories/GHSA-p9jv-wh6m-8qc3
+github.com/_all/by-person/dave.example/remediation_developer/GHSA-ph6m-8h2f-whcv -> ../../../../solo/gamma/advisories/GHSA-ph6m-8h2f-whcv
+github.com/_all/by-person/dave.example/remediation_developer/GHSA-rvg9-jv8q-27wh -> ../../../../octo-org/alpha/advisories/GHSA-rvg9-jv8q-27wh
+github.com/_all/by-person/dave.example/remediation_developer/GHSA-w9jv-8h27-49rv -> ../../../../octo-org/beta/advisories/GHSA-w9jv-8h27-49rv
+github.com/_all/by-person/dave.example/remediation_developer/GHSA-wq6m-phj7-p5rv -> ../../../../octo-org/beta/advisories/GHSA-wq6m-phj7-p5rv
+github.com/_all/by-person/dave.example/remediation_developer/GHSA-wx27-8hjv-pxc3 -> ../../../../solo/gamma/advisories/GHSA-wx27-8hjv-pxc3
+github.com/_all/by-severity/
+github.com/_all/by-severity/_none/
+github.com/_all/by-severity/_none/GHSA-563w-qrv8-5j74 -> ../../../octo-org/alpha/advisories/GHSA-563w-qrv8-5j74
+github.com/_all/by-severity/_none/GHSA-8xr7-gq67-8hc3 -> ../../../octo-org/alpha/advisories/GHSA-8xr7-gq67-8hc3
+github.com/_all/by-severity/_none/GHSA-c38x-2fg5-2fwh -> ../../../solo/gamma/advisories/GHSA-c38x-2fg5-2fwh
+github.com/_all/by-severity/_none/GHSA-fghr-fg56-v8hj -> ../../../solo/gamma/advisories/GHSA-fghr-fg56-v8hj
+github.com/_all/by-severity/_none/GHSA-j78x-cm4x-j38h -> ../../../octo-org/beta/advisories/GHSA-j78x-cm4x-j38h
+github.com/_all/by-severity/_none/GHSA-mghj-vpq2-fw5j -> ../../../octo-org/beta/advisories/GHSA-mghj-vpq2-fw5j
+github.com/_all/by-severity/critical/
+github.com/_all/by-severity/critical/GHSA-3w5c-fp52-3gqr -> ../../../octo-org/alpha/advisories/GHSA-3w5c-fp52-3gqr
+github.com/_all/by-severity/critical/GHSA-45c3-wqr3-w9cv -> ../../../octo-org/alpha/advisories/GHSA-45c3-wqr3-w9cv
+github.com/_all/by-severity/critical/GHSA-52m4-5cfw-q638 -> ../../../solo/gamma/advisories/GHSA-52m4-5cfw-q638
+github.com/_all/by-severity/critical/GHSA-5jmp-5rf4-q674 -> ../../../octo-org/alpha/advisories/GHSA-5jmp-5rf4-q674
+github.com/_all/by-severity/critical/GHSA-6fwq-jf4x-j3wh -> ../../../solo/gamma/advisories/GHSA-6fwq-jf4x-j3wh
+github.com/_all/by-severity/critical/GHSA-7p5c-vgq2-f4hj -> ../../../solo/gamma/advisories/GHSA-7p5c-vgq2-f4hj
+github.com/_all/by-severity/critical/GHSA-96m4-hj7p-hrm8 -> ../../../octo-org/beta/advisories/GHSA-96m4-hj7p-hrm8
+github.com/_all/by-severity/critical/GHSA-cfwq-2mwq-cm89 -> ../../../octo-org/beta/advisories/GHSA-cfwq-2mwq-cm89
+github.com/_all/by-severity/critical/GHSA-fw5c-7phr-3p5c -> ../../../octo-org/beta/advisories/GHSA-fw5c-7phr-3p5c
+github.com/_all/by-severity/high/
+github.com/_all/by-severity/high/GHSA-2mgh-2fwq-6vw9 -> ../../../solo/gamma/advisories/GHSA-2mgh-2fwq-6vw9
+github.com/_all/by-severity/high/GHSA-4527-ph6f-8qr3 -> ../../../octo-org/beta/advisories/GHSA-4527-ph6f-8qr3
+github.com/_all/by-severity/high/GHSA-5c7w-5jvg-5jm4 -> ../../../octo-org/beta/advisories/GHSA-5c7w-5jvg-5jm4
+github.com/_all/by-severity/high/GHSA-6vgh-cmgh-2f89 -> ../../../octo-org/beta/advisories/GHSA-6vgh-cmgh-2f89
+github.com/_all/by-severity/high/GHSA-rvg9-jv8q-27wh -> ../../../octo-org/alpha/advisories/GHSA-rvg9-jv8q-27wh
+github.com/_all/by-severity/high/GHSA-v4q2-3pxr-m4qj -> ../../../octo-org/alpha/advisories/GHSA-v4q2-3pxr-m4qj
+github.com/_all/by-severity/high/GHSA-wh2v-8qjv-g5cv -> ../../../octo-org/alpha/advisories/GHSA-wh2v-8qjv-g5cv
+github.com/_all/by-severity/high/GHSA-wx27-8hjv-pxc3 -> ../../../solo/gamma/advisories/GHSA-wx27-8hjv-pxc3
+github.com/_all/by-severity/high/GHSA-xc7w-qj7p-h238 -> ../../../solo/gamma/advisories/GHSA-xc7w-qj7p-h238
+github.com/_all/by-severity/low/
+github.com/_all/by-severity/low/GHSA-92f8-9r3g-9r78 -> ../../../octo-org/alpha/advisories/GHSA-92f8-9r3g-9r78
+github.com/_all/by-severity/low/GHSA-cfpx-jvph-6mw9 -> ../../../octo-org/alpha/advisories/GHSA-cfpx-jvph-6mw9
+github.com/_all/by-severity/low/GHSA-m4x2-3g9c-7ghr -> ../../../solo/gamma/advisories/GHSA-m4x2-3g9c-7ghr
+github.com/_all/by-severity/low/GHSA-ph6m-8h2f-whcv -> ../../../solo/gamma/advisories/GHSA-ph6m-8h2f-whcv
+github.com/_all/by-severity/low/GHSA-v8x2-fgx6-v45r -> ../../../octo-org/beta/advisories/GHSA-v8x2-fgx6-v45r
+github.com/_all/by-severity/low/GHSA-wq6m-phj7-p5rv -> ../../../octo-org/beta/advisories/GHSA-wq6m-phj7-p5rv
+github.com/_all/by-severity/medium/
+github.com/_all/by-severity/medium/GHSA-j345-6vwq-j3wh -> ../../../octo-org/alpha/advisories/GHSA-j345-6vwq-j3wh
+github.com/_all/by-severity/medium/GHSA-mg9r-fwqr-fwqj -> ../../../octo-org/alpha/advisories/GHSA-mg9r-fwqr-fwqj
+github.com/_all/by-severity/medium/GHSA-p9jv-wh6m-8qc3 -> ../../../solo/gamma/advisories/GHSA-p9jv-wh6m-8qc3
+github.com/_all/by-severity/medium/GHSA-qjvg-5jvp-5j34 -> ../../../solo/gamma/advisories/GHSA-qjvg-5jvp-5j34
+github.com/_all/by-severity/medium/GHSA-w9jv-8h27-49rv -> ../../../octo-org/beta/advisories/GHSA-w9jv-8h27-49rv
+github.com/_all/by-severity/medium/GHSA-xrvg-hjm8-q6m4 -> ../../../octo-org/beta/advisories/GHSA-xrvg-hjm8-q6m4
+github.com/_all/by-state/
+github.com/_all/by-state/closed/
+github.com/_all/by-state/closed/GHSA-92f8-9r3g-9r78 -> ../../../octo-org/alpha/advisories/GHSA-92f8-9r3g-9r78
+github.com/_all/by-state/closed/GHSA-cfpx-jvph-6mw9 -> ../../../octo-org/alpha/advisories/GHSA-cfpx-jvph-6mw9
+github.com/_all/by-state/closed/GHSA-m4x2-3g9c-7ghr -> ../../../solo/gamma/advisories/GHSA-m4x2-3g9c-7ghr
+github.com/_all/by-state/closed/GHSA-ph6m-8h2f-whcv -> ../../../solo/gamma/advisories/GHSA-ph6m-8h2f-whcv
+github.com/_all/by-state/closed/GHSA-v8x2-fgx6-v45r -> ../../../octo-org/beta/advisories/GHSA-v8x2-fgx6-v45r
+github.com/_all/by-state/closed/GHSA-wq6m-phj7-p5rv -> ../../../octo-org/beta/advisories/GHSA-wq6m-phj7-p5rv
+github.com/_all/by-state/draft/
+github.com/_all/by-state/draft/GHSA-2mgh-2fwq-6vw9 -> ../../../solo/gamma/advisories/GHSA-2mgh-2fwq-6vw9
+github.com/_all/by-state/draft/GHSA-4527-ph6f-8qr3 -> ../../../octo-org/beta/advisories/GHSA-4527-ph6f-8qr3
+github.com/_all/by-state/draft/GHSA-5c7w-5jvg-5jm4 -> ../../../octo-org/beta/advisories/GHSA-5c7w-5jvg-5jm4
+github.com/_all/by-state/draft/GHSA-6vgh-cmgh-2f89 -> ../../../octo-org/beta/advisories/GHSA-6vgh-cmgh-2f89
+github.com/_all/by-state/draft/GHSA-rvg9-jv8q-27wh -> ../../../octo-org/alpha/advisories/GHSA-rvg9-jv8q-27wh
+github.com/_all/by-state/draft/GHSA-v4q2-3pxr-m4qj -> ../../../octo-org/alpha/advisories/GHSA-v4q2-3pxr-m4qj
+github.com/_all/by-state/draft/GHSA-wh2v-8qjv-g5cv -> ../../../octo-org/alpha/advisories/GHSA-wh2v-8qjv-g5cv
+github.com/_all/by-state/draft/GHSA-wx27-8hjv-pxc3 -> ../../../solo/gamma/advisories/GHSA-wx27-8hjv-pxc3
+github.com/_all/by-state/draft/GHSA-xc7w-qj7p-h238 -> ../../../solo/gamma/advisories/GHSA-xc7w-qj7p-h238
+github.com/_all/by-state/published/
+github.com/_all/by-state/published/GHSA-j345-6vwq-j3wh -> ../../../octo-org/alpha/advisories/GHSA-j345-6vwq-j3wh
+github.com/_all/by-state/published/GHSA-mg9r-fwqr-fwqj -> ../../../octo-org/alpha/advisories/GHSA-mg9r-fwqr-fwqj
+github.com/_all/by-state/published/GHSA-p9jv-wh6m-8qc3 -> ../../../solo/gamma/advisories/GHSA-p9jv-wh6m-8qc3
+github.com/_all/by-state/published/GHSA-qjvg-5jvp-5j34 -> ../../../solo/gamma/advisories/GHSA-qjvg-5jvp-5j34
+github.com/_all/by-state/published/GHSA-w9jv-8h27-49rv -> ../../../octo-org/beta/advisories/GHSA-w9jv-8h27-49rv
+github.com/_all/by-state/published/GHSA-xrvg-hjm8-q6m4 -> ../../../octo-org/beta/advisories/GHSA-xrvg-hjm8-q6m4
+github.com/_all/by-state/triage/
+github.com/_all/by-state/triage/GHSA-3w5c-fp52-3gqr -> ../../../octo-org/alpha/advisories/GHSA-3w5c-fp52-3gqr
+github.com/_all/by-state/triage/GHSA-45c3-wqr3-w9cv -> ../../../octo-org/alpha/advisories/GHSA-45c3-wqr3-w9cv
+github.com/_all/by-state/triage/GHSA-52m4-5cfw-q638 -> ../../../solo/gamma/advisories/GHSA-52m4-5cfw-q638
+github.com/_all/by-state/triage/GHSA-5jmp-5rf4-q674 -> ../../../octo-org/alpha/advisories/GHSA-5jmp-5rf4-q674
+github.com/_all/by-state/triage/GHSA-6fwq-jf4x-j3wh -> ../../../solo/gamma/advisories/GHSA-6fwq-jf4x-j3wh
+github.com/_all/by-state/triage/GHSA-7p5c-vgq2-f4hj -> ../../../solo/gamma/advisories/GHSA-7p5c-vgq2-f4hj
+github.com/_all/by-state/triage/GHSA-96m4-hj7p-hrm8 -> ../../../octo-org/beta/advisories/GHSA-96m4-hj7p-hrm8
+github.com/_all/by-state/triage/GHSA-cfwq-2mwq-cm89 -> ../../../octo-org/beta/advisories/GHSA-cfwq-2mwq-cm89
+github.com/_all/by-state/triage/GHSA-fw5c-7phr-3p5c -> ../../../octo-org/beta/advisories/GHSA-fw5c-7phr-3p5c
+github.com/_all/by-state/withdrawn/
+github.com/_all/by-state/withdrawn/GHSA-563w-qrv8-5j74 -> ../../../octo-org/alpha/advisories/GHSA-563w-qrv8-5j74
+github.com/_all/by-state/withdrawn/GHSA-8xr7-gq67-8hc3 -> ../../../octo-org/alpha/advisories/GHSA-8xr7-gq67-8hc3
+github.com/_all/by-state/withdrawn/GHSA-c38x-2fg5-2fwh -> ../../../solo/gamma/advisories/GHSA-c38x-2fg5-2fwh
+github.com/_all/by-state/withdrawn/GHSA-fghr-fg56-v8hj -> ../../../solo/gamma/advisories/GHSA-fghr-fg56-v8hj
+github.com/_all/by-state/withdrawn/GHSA-j78x-cm4x-j38h -> ../../../octo-org/beta/advisories/GHSA-j78x-cm4x-j38h
+github.com/_all/by-state/withdrawn/GHSA-mghj-vpq2-fw5j -> ../../../octo-org/beta/advisories/GHSA-mghj-vpq2-fw5j
+github.com/_all/by-year/
+github.com/_all/by-year/2026/
+github.com/_all/by-year/2026/02/
+github.com/_all/by-year/2026/02/GHSA-3w5c-fp52-3gqr -> ../../../../octo-org/alpha/advisories/GHSA-3w5c-fp52-3gqr
+github.com/_all/by-year/2026/02/GHSA-4527-ph6f-8qr3 -> ../../../../octo-org/beta/advisories/GHSA-4527-ph6f-8qr3
+github.com/_all/by-year/2026/02/GHSA-52m4-5cfw-q638 -> ../../../../solo/gamma/advisories/GHSA-52m4-5cfw-q638
+github.com/_all/by-year/2026/02/GHSA-96m4-hj7p-hrm8 -> ../../../../octo-org/beta/advisories/GHSA-96m4-hj7p-hrm8
+github.com/_all/by-year/2026/02/GHSA-rvg9-jv8q-27wh -> ../../../../octo-org/alpha/advisories/GHSA-rvg9-jv8q-27wh
+github.com/_all/by-year/2026/02/GHSA-wx27-8hjv-pxc3 -> ../../../../solo/gamma/advisories/GHSA-wx27-8hjv-pxc3
+github.com/_all/by-year/2026/03/
+github.com/_all/by-year/2026/03/GHSA-8xr7-gq67-8hc3 -> ../../../../octo-org/alpha/advisories/GHSA-8xr7-gq67-8hc3
+github.com/_all/by-year/2026/03/GHSA-92f8-9r3g-9r78 -> ../../../../octo-org/alpha/advisories/GHSA-92f8-9r3g-9r78
+github.com/_all/by-year/2026/03/GHSA-c38x-2fg5-2fwh -> ../../../../solo/gamma/advisories/GHSA-c38x-2fg5-2fwh
+github.com/_all/by-year/2026/03/GHSA-j345-6vwq-j3wh -> ../../../../octo-org/alpha/advisories/GHSA-j345-6vwq-j3wh
+github.com/_all/by-year/2026/03/GHSA-j78x-cm4x-j38h -> ../../../../octo-org/beta/advisories/GHSA-j78x-cm4x-j38h
+github.com/_all/by-year/2026/03/GHSA-m4x2-3g9c-7ghr -> ../../../../solo/gamma/advisories/GHSA-m4x2-3g9c-7ghr
+github.com/_all/by-year/2026/03/GHSA-p9jv-wh6m-8qc3 -> ../../../../solo/gamma/advisories/GHSA-p9jv-wh6m-8qc3
+github.com/_all/by-year/2026/03/GHSA-v8x2-fgx6-v45r -> ../../../../octo-org/beta/advisories/GHSA-v8x2-fgx6-v45r
+github.com/_all/by-year/2026/03/GHSA-w9jv-8h27-49rv -> ../../../../octo-org/beta/advisories/GHSA-w9jv-8h27-49rv
+github.com/_all/by-year/2026/04/
+github.com/_all/by-year/2026/04/GHSA-45c3-wqr3-w9cv -> ../../../../octo-org/alpha/advisories/GHSA-45c3-wqr3-w9cv
+github.com/_all/by-year/2026/04/GHSA-5c7w-5jvg-5jm4 -> ../../../../octo-org/beta/advisories/GHSA-5c7w-5jvg-5jm4
+github.com/_all/by-year/2026/04/GHSA-6fwq-jf4x-j3wh -> ../../../../solo/gamma/advisories/GHSA-6fwq-jf4x-j3wh
+github.com/_all/by-year/2026/04/GHSA-cfwq-2mwq-cm89 -> ../../../../octo-org/beta/advisories/GHSA-cfwq-2mwq-cm89
+github.com/_all/by-year/2026/04/GHSA-v4q2-3pxr-m4qj -> ../../../../octo-org/alpha/advisories/GHSA-v4q2-3pxr-m4qj
+github.com/_all/by-year/2026/04/GHSA-xc7w-qj7p-h238 -> ../../../../solo/gamma/advisories/GHSA-xc7w-qj7p-h238
+github.com/_all/by-year/2026/05/
+github.com/_all/by-year/2026/05/GHSA-563w-qrv8-5j74 -> ../../../../octo-org/alpha/advisories/GHSA-563w-qrv8-5j74
+github.com/_all/by-year/2026/05/GHSA-cfpx-jvph-6mw9 -> ../../../../octo-org/alpha/advisories/GHSA-cfpx-jvph-6mw9
+github.com/_all/by-year/2026/05/GHSA-fghr-fg56-v8hj -> ../../../../solo/gamma/advisories/GHSA-fghr-fg56-v8hj
+github.com/_all/by-year/2026/05/GHSA-mg9r-fwqr-fwqj -> ../../../../octo-org/alpha/advisories/GHSA-mg9r-fwqr-fwqj
+github.com/_all/by-year/2026/05/GHSA-mghj-vpq2-fw5j -> ../../../../octo-org/beta/advisories/GHSA-mghj-vpq2-fw5j
+github.com/_all/by-year/2026/05/GHSA-ph6m-8h2f-whcv -> ../../../../solo/gamma/advisories/GHSA-ph6m-8h2f-whcv
+github.com/_all/by-year/2026/05/GHSA-qjvg-5jvp-5j34 -> ../../../../solo/gamma/advisories/GHSA-qjvg-5jvp-5j34
+github.com/_all/by-year/2026/05/GHSA-wq6m-phj7-p5rv -> ../../../../octo-org/beta/advisories/GHSA-wq6m-phj7-p5rv
+github.com/_all/by-year/2026/05/GHSA-xrvg-hjm8-q6m4 -> ../../../../octo-org/beta/advisories/GHSA-xrvg-hjm8-q6m4
+github.com/_all/by-year/2026/06/
+github.com/_all/by-year/2026/06/GHSA-2mgh-2fwq-6vw9 -> ../../../../solo/gamma/advisories/GHSA-2mgh-2fwq-6vw9
+github.com/_all/by-year/2026/06/GHSA-5jmp-5rf4-q674 -> ../../../../octo-org/alpha/advisories/GHSA-5jmp-5rf4-q674
+github.com/_all/by-year/2026/06/GHSA-6vgh-cmgh-2f89 -> ../../../../octo-org/beta/advisories/GHSA-6vgh-cmgh-2f89
+github.com/_all/by-year/2026/06/GHSA-7p5c-vgq2-f4hj -> ../../../../solo/gamma/advisories/GHSA-7p5c-vgq2-f4hj
+github.com/_all/by-year/2026/06/GHSA-fw5c-7phr-3p5c -> ../../../../octo-org/beta/advisories/GHSA-fw5c-7phr-3p5c
+github.com/_all/by-year/2026/06/GHSA-wh2v-8qjv-g5cv -> ../../../../octo-org/alpha/advisories/GHSA-wh2v-8qjv-g5cv
+github.com/_all/needs/
+github.com/_all/needs/cve/
+github.com/_all/needs/cve/GHSA-2mgh-2fwq-6vw9 -> ../../../solo/gamma/advisories/GHSA-2mgh-2fwq-6vw9
+github.com/_all/needs/cve/GHSA-4527-ph6f-8qr3 -> ../../../octo-org/beta/advisories/GHSA-4527-ph6f-8qr3
+github.com/_all/needs/cve/GHSA-6vgh-cmgh-2f89 -> ../../../octo-org/beta/advisories/GHSA-6vgh-cmgh-2f89
+github.com/_all/needs/cve/GHSA-j345-6vwq-j3wh -> ../../../octo-org/alpha/advisories/GHSA-j345-6vwq-j3wh
+github.com/_all/needs/cve/GHSA-mg9r-fwqr-fwqj -> ../../../octo-org/alpha/advisories/GHSA-mg9r-fwqr-fwqj
+github.com/_all/needs/cve/GHSA-p9jv-wh6m-8qc3 -> ../../../solo/gamma/advisories/GHSA-p9jv-wh6m-8qc3
+github.com/_all/needs/cve/GHSA-qjvg-5jvp-5j34 -> ../../../solo/gamma/advisories/GHSA-qjvg-5jvp-5j34
+github.com/_all/needs/cve/GHSA-rvg9-jv8q-27wh -> ../../../octo-org/alpha/advisories/GHSA-rvg9-jv8q-27wh
+github.com/_all/needs/cve/GHSA-w9jv-8h27-49rv -> ../../../octo-org/beta/advisories/GHSA-w9jv-8h27-49rv
+github.com/_all/needs/cve/GHSA-wh2v-8qjv-g5cv -> ../../../octo-org/alpha/advisories/GHSA-wh2v-8qjv-g5cv
+github.com/_all/needs/cve/GHSA-wx27-8hjv-pxc3 -> ../../../solo/gamma/advisories/GHSA-wx27-8hjv-pxc3
+github.com/_all/needs/cve/GHSA-xrvg-hjm8-q6m4 -> ../../../octo-org/beta/advisories/GHSA-xrvg-hjm8-q6m4
+github.com/_all/needs/cwe/
+github.com/_all/needs/cwe/GHSA-2mgh-2fwq-6vw9 -> ../../../solo/gamma/advisories/GHSA-2mgh-2fwq-6vw9
+github.com/_all/needs/cwe/GHSA-45c3-wqr3-w9cv -> ../../../octo-org/alpha/advisories/GHSA-45c3-wqr3-w9cv
+github.com/_all/needs/cwe/GHSA-6fwq-jf4x-j3wh -> ../../../solo/gamma/advisories/GHSA-6fwq-jf4x-j3wh
+github.com/_all/needs/cwe/GHSA-6vgh-cmgh-2f89 -> ../../../octo-org/beta/advisories/GHSA-6vgh-cmgh-2f89
+github.com/_all/needs/cwe/GHSA-8xr7-gq67-8hc3 -> ../../../octo-org/alpha/advisories/GHSA-8xr7-gq67-8hc3
+github.com/_all/needs/cwe/GHSA-c38x-2fg5-2fwh -> ../../../solo/gamma/advisories/GHSA-c38x-2fg5-2fwh
+github.com/_all/needs/cwe/GHSA-cfwq-2mwq-cm89 -> ../../../octo-org/beta/advisories/GHSA-cfwq-2mwq-cm89
+github.com/_all/needs/cwe/GHSA-j78x-cm4x-j38h -> ../../../octo-org/beta/advisories/GHSA-j78x-cm4x-j38h
+github.com/_all/needs/cwe/GHSA-wh2v-8qjv-g5cv -> ../../../octo-org/alpha/advisories/GHSA-wh2v-8qjv-g5cv
+github.com/_all/needs/package/
+github.com/_all/needs/package/GHSA-3w5c-fp52-3gqr -> ../../../octo-org/alpha/advisories/GHSA-3w5c-fp52-3gqr
+github.com/_all/needs/package/GHSA-45c3-wqr3-w9cv -> ../../../octo-org/alpha/advisories/GHSA-45c3-wqr3-w9cv
+github.com/_all/needs/package/GHSA-52m4-5cfw-q638 -> ../../../solo/gamma/advisories/GHSA-52m4-5cfw-q638
+github.com/_all/needs/package/GHSA-5jmp-5rf4-q674 -> ../../../octo-org/alpha/advisories/GHSA-5jmp-5rf4-q674
+github.com/_all/needs/package/GHSA-6fwq-jf4x-j3wh -> ../../../solo/gamma/advisories/GHSA-6fwq-jf4x-j3wh
+github.com/_all/needs/package/GHSA-7p5c-vgq2-f4hj -> ../../../solo/gamma/advisories/GHSA-7p5c-vgq2-f4hj
+github.com/_all/needs/package/GHSA-92f8-9r3g-9r78 -> ../../../octo-org/alpha/advisories/GHSA-92f8-9r3g-9r78
+github.com/_all/needs/package/GHSA-96m4-hj7p-hrm8 -> ../../../octo-org/beta/advisories/GHSA-96m4-hj7p-hrm8
+github.com/_all/needs/package/GHSA-cfpx-jvph-6mw9 -> ../../../octo-org/alpha/advisories/GHSA-cfpx-jvph-6mw9
+github.com/_all/needs/package/GHSA-cfwq-2mwq-cm89 -> ../../../octo-org/beta/advisories/GHSA-cfwq-2mwq-cm89
+github.com/_all/needs/package/GHSA-fw5c-7phr-3p5c -> ../../../octo-org/beta/advisories/GHSA-fw5c-7phr-3p5c
+github.com/_all/needs/package/GHSA-m4x2-3g9c-7ghr -> ../../../solo/gamma/advisories/GHSA-m4x2-3g9c-7ghr
+github.com/_all/needs/package/GHSA-ph6m-8h2f-whcv -> ../../../solo/gamma/advisories/GHSA-ph6m-8h2f-whcv
+github.com/_all/needs/package/GHSA-v8x2-fgx6-v45r -> ../../../octo-org/beta/advisories/GHSA-v8x2-fgx6-v45r
+github.com/_all/needs/package/GHSA-wq6m-phj7-p5rv -> ../../../octo-org/beta/advisories/GHSA-wq6m-phj7-p5rv
+github.com/_all/needs/patch/
+github.com/_all/needs/patch/GHSA-563w-qrv8-5j74 -> ../../../octo-org/alpha/advisories/GHSA-563w-qrv8-5j74
+github.com/_all/needs/patch/GHSA-8xr7-gq67-8hc3 -> ../../../octo-org/alpha/advisories/GHSA-8xr7-gq67-8hc3
+github.com/_all/needs/patch/GHSA-92f8-9r3g-9r78 -> ../../../octo-org/alpha/advisories/GHSA-92f8-9r3g-9r78
+github.com/_all/needs/patch/GHSA-c38x-2fg5-2fwh -> ../../../solo/gamma/advisories/GHSA-c38x-2fg5-2fwh
+github.com/_all/needs/patch/GHSA-cfpx-jvph-6mw9 -> ../../../octo-org/alpha/advisories/GHSA-cfpx-jvph-6mw9
+github.com/_all/needs/patch/GHSA-fghr-fg56-v8hj -> ../../../solo/gamma/advisories/GHSA-fghr-fg56-v8hj
+github.com/_all/needs/patch/GHSA-j345-6vwq-j3wh -> ../../../octo-org/alpha/advisories/GHSA-j345-6vwq-j3wh
+github.com/_all/needs/patch/GHSA-j78x-cm4x-j38h -> ../../../octo-org/beta/advisories/GHSA-j78x-cm4x-j38h
+github.com/_all/needs/patch/GHSA-m4x2-3g9c-7ghr -> ../../../solo/gamma/advisories/GHSA-m4x2-3g9c-7ghr
+github.com/_all/needs/patch/GHSA-mg9r-fwqr-fwqj -> ../../../octo-org/alpha/advisories/GHSA-mg9r-fwqr-fwqj
+github.com/_all/needs/patch/GHSA-mghj-vpq2-fw5j -> ../../../octo-org/beta/advisories/GHSA-mghj-vpq2-fw5j
+github.com/_all/needs/patch/GHSA-p9jv-wh6m-8qc3 -> ../../../solo/gamma/advisories/GHSA-p9jv-wh6m-8qc3
+github.com/_all/needs/patch/GHSA-ph6m-8h2f-whcv -> ../../../solo/gamma/advisories/GHSA-ph6m-8h2f-whcv
+github.com/_all/needs/patch/GHSA-qjvg-5jvp-5j34 -> ../../../solo/gamma/advisories/GHSA-qjvg-5jvp-5j34
+github.com/_all/needs/patch/GHSA-v8x2-fgx6-v45r -> ../../../octo-org/beta/advisories/GHSA-v8x2-fgx6-v45r
+github.com/_all/needs/patch/GHSA-w9jv-8h27-49rv -> ../../../octo-org/beta/advisories/GHSA-w9jv-8h27-49rv
+github.com/_all/needs/patch/GHSA-wq6m-phj7-p5rv -> ../../../octo-org/beta/advisories/GHSA-wq6m-phj7-p5rv
+github.com/_all/needs/patch/GHSA-xrvg-hjm8-q6m4 -> ../../../octo-org/beta/advisories/GHSA-xrvg-hjm8-q6m4
+github.com/_all/needs/severity/
+github.com/_all/needs/severity/GHSA-563w-qrv8-5j74 -> ../../../octo-org/alpha/advisories/GHSA-563w-qrv8-5j74
+github.com/_all/needs/severity/GHSA-8xr7-gq67-8hc3 -> ../../../octo-org/alpha/advisories/GHSA-8xr7-gq67-8hc3
+github.com/_all/needs/severity/GHSA-c38x-2fg5-2fwh -> ../../../solo/gamma/advisories/GHSA-c38x-2fg5-2fwh
+github.com/_all/needs/severity/GHSA-fghr-fg56-v8hj -> ../../../solo/gamma/advisories/GHSA-fghr-fg56-v8hj
+github.com/_all/needs/severity/GHSA-j78x-cm4x-j38h -> ../../../octo-org/beta/advisories/GHSA-j78x-cm4x-j38h
+github.com/_all/needs/severity/GHSA-mghj-vpq2-fw5j -> ../../../octo-org/beta/advisories/GHSA-mghj-vpq2-fw5j
+github.com/_all/stale/
+github.com/_all/stale/triage-30d/
+github.com/_all/stale/triage-30d/GHSA-3w5c-fp52-3gqr -> ../../../octo-org/alpha/advisories/GHSA-3w5c-fp52-3gqr
+github.com/_all/stale/triage-30d/GHSA-45c3-wqr3-w9cv -> ../../../octo-org/alpha/advisories/GHSA-45c3-wqr3-w9cv
+github.com/_all/stale/triage-30d/GHSA-52m4-5cfw-q638 -> ../../../solo/gamma/advisories/GHSA-52m4-5cfw-q638
+github.com/_all/stale/triage-30d/GHSA-6fwq-jf4x-j3wh -> ../../../solo/gamma/advisories/GHSA-6fwq-jf4x-j3wh
+github.com/_all/stale/triage-30d/GHSA-96m4-hj7p-hrm8 -> ../../../octo-org/beta/advisories/GHSA-96m4-hj7p-hrm8
+github.com/_all/stale/triage-30d/GHSA-cfwq-2mwq-cm89 -> ../../../octo-org/beta/advisories/GHSA-cfwq-2mwq-cm89
+github.com/octo-org/
+github.com/octo-org/alpha/
+github.com/octo-org/alpha/by-cve/
+github.com/octo-org/alpha/by-cve/CVE-2026-03520 -> ../advisories/GHSA-5jmp-5rf4-q674
+github.com/octo-org/alpha/by-cve/CVE-2026-03523 -> ../advisories/GHSA-cfpx-jvph-6mw9
+github.com/octo-org/alpha/by-cve/CVE-2026-03526 -> ../advisories/GHSA-v4q2-3pxr-m4qj
+github.com/octo-org/alpha/by-cve/CVE-2026-03529 -> ../advisories/GHSA-8xr7-gq67-8hc3
+github.com/octo-org/alpha/by-cve/CVE-2026-09999 -> ../advisories/GHSA-45c3-wqr3-w9cv
+github.com/octo-org/alpha/by-cve/CVE-2026-09999_GHSA-563w-qrv8-5j74 -> ../advisories/GHSA-563w-qrv8-5j74
+github.com/octo-org/alpha/by-person/
+github.com/octo-org/alpha/by-person/alice/
+github.com/octo-org/alpha/by-person/alice/reporter/
+github.com/octo-org/alpha/by-person/alice/reporter/GHSA-563w-qrv8-5j74 -> ../../../advisories/GHSA-563w-qrv8-5j74
+github.com/octo-org/alpha/by-person/alice/reporter/GHSA-5jmp-5rf4-q674 -> ../../../advisories/GHSA-5jmp-5rf4-q674
+github.com/octo-org/alpha/by-person/alice/reporter/GHSA-92f8-9r3g-9r78 -> ../../../advisories/GHSA-92f8-9r3g-9r78
+github.com/octo-org/alpha/by-person/bob/
+github.com/octo-org/alpha/by-person/bob/collaborator/
+github.com/octo-org/alpha/by-person/bob/collaborator/GHSA-563w-qrv8-5j74 -> ../../../advisories/GHSA-563w-qrv8-5j74
+github.com/octo-org/alpha/by-person/bob/collaborator/GHSA-5jmp-5rf4-q674 -> ../../../advisories/GHSA-5jmp-5rf4-q674
+github.com/octo-org/alpha/by-person/bob/collaborator/GHSA-92f8-9r3g-9r78 -> ../../../advisories/GHSA-92f8-9r3g-9r78
+github.com/octo-org/alpha/by-person/bob/finder/
+github.com/octo-org/alpha/by-person/bob/finder/GHSA-45c3-wqr3-w9cv -> ../../../advisories/GHSA-45c3-wqr3-w9cv
+github.com/octo-org/alpha/by-person/bob/finder/GHSA-8xr7-gq67-8hc3 -> ../../../advisories/GHSA-8xr7-gq67-8hc3
+github.com/octo-org/alpha/by-person/bob/finder/GHSA-wh2v-8qjv-g5cv -> ../../../advisories/GHSA-wh2v-8qjv-g5cv
+github.com/octo-org/alpha/by-person/carol/
+github.com/octo-org/alpha/by-person/carol/coordinator/
+github.com/octo-org/alpha/by-person/carol/coordinator/GHSA-3w5c-fp52-3gqr -> ../../../advisories/GHSA-3w5c-fp52-3gqr
+github.com/octo-org/alpha/by-person/carol/coordinator/GHSA-mg9r-fwqr-fwqj -> ../../../advisories/GHSA-mg9r-fwqr-fwqj
+github.com/octo-org/alpha/by-person/carol/coordinator/GHSA-v4q2-3pxr-m4qj -> ../../../advisories/GHSA-v4q2-3pxr-m4qj
+github.com/octo-org/alpha/by-person/dave.example/
+github.com/octo-org/alpha/by-person/dave.example/collaborator/
+github.com/octo-org/alpha/by-person/dave.example/collaborator/GHSA-3w5c-fp52-3gqr -> ../../../advisories/GHSA-3w5c-fp52-3gqr
+github.com/octo-org/alpha/by-person/dave.example/collaborator/GHSA-mg9r-fwqr-fwqj -> ../../../advisories/GHSA-mg9r-fwqr-fwqj
+github.com/octo-org/alpha/by-person/dave.example/collaborator/GHSA-v4q2-3pxr-m4qj -> ../../../advisories/GHSA-v4q2-3pxr-m4qj
+github.com/octo-org/alpha/by-person/dave.example/remediation_developer/
+github.com/octo-org/alpha/by-person/dave.example/remediation_developer/GHSA-cfpx-jvph-6mw9 -> ../../../advisories/GHSA-cfpx-jvph-6mw9
+github.com/octo-org/alpha/by-person/dave.example/remediation_developer/GHSA-j345-6vwq-j3wh -> ../../../advisories/GHSA-j345-6vwq-j3wh
+github.com/octo-org/alpha/by-person/dave.example/remediation_developer/GHSA-rvg9-jv8q-27wh -> ../../../advisories/GHSA-rvg9-jv8q-27wh
+github.com/octo-org/alpha/by-severity/
+github.com/octo-org/alpha/by-severity/_none/
+github.com/octo-org/alpha/by-severity/_none/GHSA-563w-qrv8-5j74 -> ../../advisories/GHSA-563w-qrv8-5j74
+github.com/octo-org/alpha/by-severity/_none/GHSA-8xr7-gq67-8hc3 -> ../../advisories/GHSA-8xr7-gq67-8hc3
+github.com/octo-org/alpha/by-severity/critical/
+github.com/octo-org/alpha/by-severity/critical/GHSA-3w5c-fp52-3gqr -> ../../advisories/GHSA-3w5c-fp52-3gqr
+github.com/octo-org/alpha/by-severity/critical/GHSA-45c3-wqr3-w9cv -> ../../advisories/GHSA-45c3-wqr3-w9cv
+github.com/octo-org/alpha/by-severity/critical/GHSA-5jmp-5rf4-q674 -> ../../advisories/GHSA-5jmp-5rf4-q674
+github.com/octo-org/alpha/by-severity/high/
+github.com/octo-org/alpha/by-severity/high/GHSA-rvg9-jv8q-27wh -> ../../advisories/GHSA-rvg9-jv8q-27wh
+github.com/octo-org/alpha/by-severity/high/GHSA-v4q2-3pxr-m4qj -> ../../advisories/GHSA-v4q2-3pxr-m4qj
+github.com/octo-org/alpha/by-severity/high/GHSA-wh2v-8qjv-g5cv -> ../../advisories/GHSA-wh2v-8qjv-g5cv
+github.com/octo-org/alpha/by-severity/low/
+github.com/octo-org/alpha/by-severity/low/GHSA-92f8-9r3g-9r78 -> ../../advisories/GHSA-92f8-9r3g-9r78
+github.com/octo-org/alpha/by-severity/low/GHSA-cfpx-jvph-6mw9 -> ../../advisories/GHSA-cfpx-jvph-6mw9
+github.com/octo-org/alpha/by-severity/medium/
+github.com/octo-org/alpha/by-severity/medium/GHSA-j345-6vwq-j3wh -> ../../advisories/GHSA-j345-6vwq-j3wh
+github.com/octo-org/alpha/by-severity/medium/GHSA-mg9r-fwqr-fwqj -> ../../advisories/GHSA-mg9r-fwqr-fwqj
+github.com/octo-org/alpha/by-state/
+github.com/octo-org/alpha/by-state/closed/
+github.com/octo-org/alpha/by-state/closed/GHSA-92f8-9r3g-9r78 -> ../../advisories/GHSA-92f8-9r3g-9r78
+github.com/octo-org/alpha/by-state/closed/GHSA-cfpx-jvph-6mw9 -> ../../advisories/GHSA-cfpx-jvph-6mw9
+github.com/octo-org/alpha/by-state/draft/
+github.com/octo-org/alpha/by-state/draft/GHSA-rvg9-jv8q-27wh -> ../../advisories/GHSA-rvg9-jv8q-27wh
+github.com/octo-org/alpha/by-state/draft/GHSA-v4q2-3pxr-m4qj -> ../../advisories/GHSA-v4q2-3pxr-m4qj
+github.com/octo-org/alpha/by-state/draft/GHSA-wh2v-8qjv-g5cv -> ../../advisories/GHSA-wh2v-8qjv-g5cv
+github.com/octo-org/alpha/by-state/published/
+github.com/octo-org/alpha/by-state/published/GHSA-j345-6vwq-j3wh -> ../../advisories/GHSA-j345-6vwq-j3wh
+github.com/octo-org/alpha/by-state/published/GHSA-mg9r-fwqr-fwqj -> ../../advisories/GHSA-mg9r-fwqr-fwqj
+github.com/octo-org/alpha/by-state/triage/
+github.com/octo-org/alpha/by-state/triage/GHSA-3w5c-fp52-3gqr -> ../../advisories/GHSA-3w5c-fp52-3gqr
+github.com/octo-org/alpha/by-state/triage/GHSA-45c3-wqr3-w9cv -> ../../advisories/GHSA-45c3-wqr3-w9cv
+github.com/octo-org/alpha/by-state/triage/GHSA-5jmp-5rf4-q674 -> ../../advisories/GHSA-5jmp-5rf4-q674
+github.com/octo-org/alpha/by-state/withdrawn/
+github.com/octo-org/alpha/by-state/withdrawn/GHSA-563w-qrv8-5j74 -> ../../advisories/GHSA-563w-qrv8-5j74
+github.com/octo-org/alpha/by-state/withdrawn/GHSA-8xr7-gq67-8hc3 -> ../../advisories/GHSA-8xr7-gq67-8hc3
+github.com/octo-org/alpha/by-year/
+github.com/octo-org/alpha/by-year/2026/
+github.com/octo-org/alpha/by-year/2026/02/
+github.com/octo-org/alpha/by-year/2026/02/GHSA-3w5c-fp52-3gqr -> ../../../advisories/GHSA-3w5c-fp52-3gqr
+github.com/octo-org/alpha/by-year/2026/02/GHSA-rvg9-jv8q-27wh -> ../../../advisories/GHSA-rvg9-jv8q-27wh
+github.com/octo-org/alpha/by-year/2026/03/
+github.com/octo-org/alpha/by-year/2026/03/GHSA-8xr7-gq67-8hc3 -> ../../../advisories/GHSA-8xr7-gq67-8hc3
+github.com/octo-org/alpha/by-year/2026/03/GHSA-92f8-9r3g-9r78 -> ../../../advisories/GHSA-92f8-9r3g-9r78
+github.com/octo-org/alpha/by-year/2026/03/GHSA-j345-6vwq-j3wh -> ../../../advisories/GHSA-j345-6vwq-j3wh
+github.com/octo-org/alpha/by-year/2026/04/
+github.com/octo-org/alpha/by-year/2026/04/GHSA-45c3-wqr3-w9cv -> ../../../advisories/GHSA-45c3-wqr3-w9cv
+github.com/octo-org/alpha/by-year/2026/04/GHSA-v4q2-3pxr-m4qj -> ../../../advisories/GHSA-v4q2-3pxr-m4qj
+github.com/octo-org/alpha/by-year/2026/05/
+github.com/octo-org/alpha/by-year/2026/05/GHSA-563w-qrv8-5j74 -> ../../../advisories/GHSA-563w-qrv8-5j74
+github.com/octo-org/alpha/by-year/2026/05/GHSA-cfpx-jvph-6mw9 -> ../../../advisories/GHSA-cfpx-jvph-6mw9
+github.com/octo-org/alpha/by-year/2026/05/GHSA-mg9r-fwqr-fwqj -> ../../../advisories/GHSA-mg9r-fwqr-fwqj
+github.com/octo-org/alpha/by-year/2026/06/
+github.com/octo-org/alpha/by-year/2026/06/GHSA-5jmp-5rf4-q674 -> ../../../advisories/GHSA-5jmp-5rf4-q674
+github.com/octo-org/alpha/by-year/2026/06/GHSA-wh2v-8qjv-g5cv -> ../../../advisories/GHSA-wh2v-8qjv-g5cv
+github.com/octo-org/alpha/needs/
+github.com/octo-org/alpha/needs/cve/
+github.com/octo-org/alpha/needs/cve/GHSA-j345-6vwq-j3wh -> ../../advisories/GHSA-j345-6vwq-j3wh
+github.com/octo-org/alpha/needs/cve/GHSA-mg9r-fwqr-fwqj -> ../../advisories/GHSA-mg9r-fwqr-fwqj
+github.com/octo-org/alpha/needs/cve/GHSA-rvg9-jv8q-27wh -> ../../advisories/GHSA-rvg9-jv8q-27wh
+github.com/octo-org/alpha/needs/cve/GHSA-wh2v-8qjv-g5cv -> ../../advisories/GHSA-wh2v-8qjv-g5cv
+github.com/octo-org/alpha/needs/cwe/
+github.com/octo-org/alpha/needs/cwe/GHSA-45c3-wqr3-w9cv -> ../../advisories/GHSA-45c3-wqr3-w9cv
+github.com/octo-org/alpha/needs/cwe/GHSA-8xr7-gq67-8hc3 -> ../../advisories/GHSA-8xr7-gq67-8hc3
+github.com/octo-org/alpha/needs/cwe/GHSA-wh2v-8qjv-g5cv -> ../../advisories/GHSA-wh2v-8qjv-g5cv
+github.com/octo-org/alpha/needs/package/
+github.com/octo-org/alpha/needs/package/GHSA-3w5c-fp52-3gqr -> ../../advisories/GHSA-3w5c-fp52-3gqr
+github.com/octo-org/alpha/needs/package/GHSA-45c3-wqr3-w9cv -> ../../advisories/GHSA-45c3-wqr3-w9cv
+github.com/octo-org/alpha/needs/package/GHSA-5jmp-5rf4-q674 -> ../../advisories/GHSA-5jmp-5rf4-q674
+github.com/octo-org/alpha/needs/package/GHSA-92f8-9r3g-9r78 -> ../../advisories/GHSA-92f8-9r3g-9r78
+github.com/octo-org/alpha/needs/package/GHSA-cfpx-jvph-6mw9 -> ../../advisories/GHSA-cfpx-jvph-6mw9
+github.com/octo-org/alpha/needs/patch/
+github.com/octo-org/alpha/needs/patch/GHSA-563w-qrv8-5j74 -> ../../advisories/GHSA-563w-qrv8-5j74
+github.com/octo-org/alpha/needs/patch/GHSA-8xr7-gq67-8hc3 -> ../../advisories/GHSA-8xr7-gq67-8hc3
+github.com/octo-org/alpha/needs/patch/GHSA-92f8-9r3g-9r78 -> ../../advisories/GHSA-92f8-9r3g-9r78
+github.com/octo-org/alpha/needs/patch/GHSA-cfpx-jvph-6mw9 -> ../../advisories/GHSA-cfpx-jvph-6mw9
+github.com/octo-org/alpha/needs/patch/GHSA-j345-6vwq-j3wh -> ../../advisories/GHSA-j345-6vwq-j3wh
+github.com/octo-org/alpha/needs/patch/GHSA-mg9r-fwqr-fwqj -> ../../advisories/GHSA-mg9r-fwqr-fwqj
+github.com/octo-org/alpha/needs/severity/
+github.com/octo-org/alpha/needs/severity/GHSA-563w-qrv8-5j74 -> ../../advisories/GHSA-563w-qrv8-5j74
+github.com/octo-org/alpha/needs/severity/GHSA-8xr7-gq67-8hc3 -> ../../advisories/GHSA-8xr7-gq67-8hc3
+github.com/octo-org/alpha/stale/
+github.com/octo-org/alpha/stale/triage-30d/
+github.com/octo-org/alpha/stale/triage-30d/GHSA-3w5c-fp52-3gqr -> ../../advisories/GHSA-3w5c-fp52-3gqr
+github.com/octo-org/alpha/stale/triage-30d/GHSA-45c3-wqr3-w9cv -> ../../advisories/GHSA-45c3-wqr3-w9cv
+github.com/octo-org/beta/
+github.com/octo-org/beta/by-cve/
+github.com/octo-org/beta/by-cve/CVE-2026-05720 -> ../advisories/GHSA-fw5c-7phr-3p5c
+github.com/octo-org/beta/by-cve/CVE-2026-05723 -> ../advisories/GHSA-wq6m-phj7-p5rv
+github.com/octo-org/beta/by-cve/CVE-2026-05726 -> ../advisories/GHSA-5c7w-5jvg-5jm4
+github.com/octo-org/beta/by-cve/CVE-2026-05729 -> ../advisories/GHSA-j78x-cm4x-j38h
+github.com/octo-org/beta/by-cve/CVE-2026-09999 -> ../advisories/GHSA-cfwq-2mwq-cm89
+github.com/octo-org/beta/by-cve/CVE-2026-09999_GHSA-mghj-vpq2-fw5j -> ../advisories/GHSA-mghj-vpq2-fw5j
+github.com/octo-org/beta/by-person/
+github.com/octo-org/beta/by-person/alice/
+github.com/octo-org/beta/by-person/alice/reporter/
+github.com/octo-org/beta/by-person/alice/reporter/GHSA-fw5c-7phr-3p5c -> ../../../advisories/GHSA-fw5c-7phr-3p5c
+github.com/octo-org/beta/by-person/alice/reporter/GHSA-mghj-vpq2-fw5j -> ../../../advisories/GHSA-mghj-vpq2-fw5j
+github.com/octo-org/beta/by-person/alice/reporter/GHSA-v8x2-fgx6-v45r -> ../../../advisories/GHSA-v8x2-fgx6-v45r
+github.com/octo-org/beta/by-person/bob/
+github.com/octo-org/beta/by-person/bob/collaborator/
+github.com/octo-org/beta/by-person/bob/collaborator/GHSA-fw5c-7phr-3p5c -> ../../../advisories/GHSA-fw5c-7phr-3p5c
+github.com/octo-org/beta/by-person/bob/collaborator/GHSA-mghj-vpq2-fw5j -> ../../../advisories/GHSA-mghj-vpq2-fw5j
+github.com/octo-org/beta/by-person/bob/collaborator/GHSA-v8x2-fgx6-v45r -> ../../../advisories/GHSA-v8x2-fgx6-v45r
+github.com/octo-org/beta/by-person/bob/finder/
+github.com/octo-org/beta/by-person/bob/finder/GHSA-6vgh-cmgh-2f89 -> ../../../advisories/GHSA-6vgh-cmgh-2f89
+github.com/octo-org/beta/by-person/bob/finder/GHSA-cfwq-2mwq-cm89 -> ../../../advisories/GHSA-cfwq-2mwq-cm89
+github.com/octo-org/beta/by-person/bob/finder/GHSA-j78x-cm4x-j38h -> ../../../advisories/GHSA-j78x-cm4x-j38h
+github.com/octo-org/beta/by-person/carol/
+github.com/octo-org/beta/by-person/carol/coordinator/
+github.com/octo-org/beta/by-person/carol/coordinator/GHSA-5c7w-5jvg-5jm4 -> ../../../advisories/GHSA-5c7w-5jvg-5jm4
+github.com/octo-org/beta/by-person/carol/coordinator/GHSA-96m4-hj7p-hrm8 -> ../../../advisories/GHSA-96m4-hj7p-hrm8
+github.com/octo-org/beta/by-person/carol/coordinator/GHSA-xrvg-hjm8-q6m4 -> ../../../advisories/GHSA-xrvg-hjm8-q6m4
+github.com/octo-org/beta/by-person/dave.example/
+github.com/octo-org/beta/by-person/dave.example/collaborator/
+github.com/octo-org/beta/by-person/dave.example/collaborator/GHSA-5c7w-5jvg-5jm4 -> ../../../advisories/GHSA-5c7w-5jvg-5jm4
+github.com/octo-org/beta/by-person/dave.example/collaborator/GHSA-96m4-hj7p-hrm8 -> ../../../advisories/GHSA-96m4-hj7p-hrm8
+github.com/octo-org/beta/by-person/dave.example/collaborator/GHSA-xrvg-hjm8-q6m4 -> ../../../advisories/GHSA-xrvg-hjm8-q6m4
+github.com/octo-org/beta/by-person/dave.example/remediation_developer/
+github.com/octo-org/beta/by-person/dave.example/remediation_developer/GHSA-4527-ph6f-8qr3 -> ../../../advisories/GHSA-4527-ph6f-8qr3
+github.com/octo-org/beta/by-person/dave.example/remediation_developer/GHSA-w9jv-8h27-49rv -> ../../../advisories/GHSA-w9jv-8h27-49rv
+github.com/octo-org/beta/by-person/dave.example/remediation_developer/GHSA-wq6m-phj7-p5rv -> ../../../advisories/GHSA-wq6m-phj7-p5rv
+github.com/octo-org/beta/by-severity/
+github.com/octo-org/beta/by-severity/_none/
+github.com/octo-org/beta/by-severity/_none/GHSA-j78x-cm4x-j38h -> ../../advisories/GHSA-j78x-cm4x-j38h
+github.com/octo-org/beta/by-severity/_none/GHSA-mghj-vpq2-fw5j -> ../../advisories/GHSA-mghj-vpq2-fw5j
+github.com/octo-org/beta/by-severity/critical/
+github.com/octo-org/beta/by-severity/critical/GHSA-96m4-hj7p-hrm8 -> ../../advisories/GHSA-96m4-hj7p-hrm8
+github.com/octo-org/beta/by-severity/critical/GHSA-cfwq-2mwq-cm89 -> ../../advisories/GHSA-cfwq-2mwq-cm89
+github.com/octo-org/beta/by-severity/critical/GHSA-fw5c-7phr-3p5c -> ../../advisories/GHSA-fw5c-7phr-3p5c
+github.com/octo-org/beta/by-severity/high/
+github.com/octo-org/beta/by-severity/high/GHSA-4527-ph6f-8qr3 -> ../../advisories/GHSA-4527-ph6f-8qr3
+github.com/octo-org/beta/by-severity/high/GHSA-5c7w-5jvg-5jm4 -> ../../advisories/GHSA-5c7w-5jvg-5jm4
+github.com/octo-org/beta/by-severity/high/GHSA-6vgh-cmgh-2f89 -> ../../advisories/GHSA-6vgh-cmgh-2f89
+github.com/octo-org/beta/by-severity/low/
+github.com/octo-org/beta/by-severity/low/GHSA-v8x2-fgx6-v45r -> ../../advisories/GHSA-v8x2-fgx6-v45r
+github.com/octo-org/beta/by-severity/low/GHSA-wq6m-phj7-p5rv -> ../../advisories/GHSA-wq6m-phj7-p5rv
+github.com/octo-org/beta/by-severity/medium/
+github.com/octo-org/beta/by-severity/medium/GHSA-w9jv-8h27-49rv -> ../../advisories/GHSA-w9jv-8h27-49rv
+github.com/octo-org/beta/by-severity/medium/GHSA-xrvg-hjm8-q6m4 -> ../../advisories/GHSA-xrvg-hjm8-q6m4
+github.com/octo-org/beta/by-state/
+github.com/octo-org/beta/by-state/closed/
+github.com/octo-org/beta/by-state/closed/GHSA-v8x2-fgx6-v45r -> ../../advisories/GHSA-v8x2-fgx6-v45r
+github.com/octo-org/beta/by-state/closed/GHSA-wq6m-phj7-p5rv -> ../../advisories/GHSA-wq6m-phj7-p5rv
+github.com/octo-org/beta/by-state/draft/
+github.com/octo-org/beta/by-state/draft/GHSA-4527-ph6f-8qr3 -> ../../advisories/GHSA-4527-ph6f-8qr3
+github.com/octo-org/beta/by-state/draft/GHSA-5c7w-5jvg-5jm4 -> ../../advisories/GHSA-5c7w-5jvg-5jm4
+github.com/octo-org/beta/by-state/draft/GHSA-6vgh-cmgh-2f89 -> ../../advisories/GHSA-6vgh-cmgh-2f89
+github.com/octo-org/beta/by-state/published/
+github.com/octo-org/beta/by-state/published/GHSA-w9jv-8h27-49rv -> ../../advisories/GHSA-w9jv-8h27-49rv
+github.com/octo-org/beta/by-state/published/GHSA-xrvg-hjm8-q6m4 -> ../../advisories/GHSA-xrvg-hjm8-q6m4
+github.com/octo-org/beta/by-state/triage/
+github.com/octo-org/beta/by-state/triage/GHSA-96m4-hj7p-hrm8 -> ../../advisories/GHSA-96m4-hj7p-hrm8
+github.com/octo-org/beta/by-state/triage/GHSA-cfwq-2mwq-cm89 -> ../../advisories/GHSA-cfwq-2mwq-cm89
+github.com/octo-org/beta/by-state/triage/GHSA-fw5c-7phr-3p5c -> ../../advisories/GHSA-fw5c-7phr-3p5c
+github.com/octo-org/beta/by-state/withdrawn/
+github.com/octo-org/beta/by-state/withdrawn/GHSA-j78x-cm4x-j38h -> ../../advisories/GHSA-j78x-cm4x-j38h
+github.com/octo-org/beta/by-state/withdrawn/GHSA-mghj-vpq2-fw5j -> ../../advisories/GHSA-mghj-vpq2-fw5j
+github.com/octo-org/beta/by-year/
+github.com/octo-org/beta/by-year/2026/
+github.com/octo-org/beta/by-year/2026/02/
+github.com/octo-org/beta/by-year/2026/02/GHSA-4527-ph6f-8qr3 -> ../../../advisories/GHSA-4527-ph6f-8qr3
+github.com/octo-org/beta/by-year/2026/02/GHSA-96m4-hj7p-hrm8 -> ../../../advisories/GHSA-96m4-hj7p-hrm8
+github.com/octo-org/beta/by-year/2026/03/
+github.com/octo-org/beta/by-year/2026/03/GHSA-j78x-cm4x-j38h -> ../../../advisories/GHSA-j78x-cm4x-j38h
+github.com/octo-org/beta/by-year/2026/03/GHSA-v8x2-fgx6-v45r -> ../../../advisories/GHSA-v8x2-fgx6-v45r
+github.com/octo-org/beta/by-year/2026/03/GHSA-w9jv-8h27-49rv -> ../../../advisories/GHSA-w9jv-8h27-49rv
+github.com/octo-org/beta/by-year/2026/04/
+github.com/octo-org/beta/by-year/2026/04/GHSA-5c7w-5jvg-5jm4 -> ../../../advisories/GHSA-5c7w-5jvg-5jm4
+github.com/octo-org/beta/by-year/2026/04/GHSA-cfwq-2mwq-cm89 -> ../../../advisories/GHSA-cfwq-2mwq-cm89
+github.com/octo-org/beta/by-year/2026/05/
+github.com/octo-org/beta/by-year/2026/05/GHSA-mghj-vpq2-fw5j -> ../../../advisories/GHSA-mghj-vpq2-fw5j
+github.com/octo-org/beta/by-year/2026/05/GHSA-wq6m-phj7-p5rv -> ../../../advisories/GHSA-wq6m-phj7-p5rv
+github.com/octo-org/beta/by-year/2026/05/GHSA-xrvg-hjm8-q6m4 -> ../../../advisories/GHSA-xrvg-hjm8-q6m4
+github.com/octo-org/beta/by-year/2026/06/
+github.com/octo-org/beta/by-year/2026/06/GHSA-6vgh-cmgh-2f89 -> ../../../advisories/GHSA-6vgh-cmgh-2f89
+github.com/octo-org/beta/by-year/2026/06/GHSA-fw5c-7phr-3p5c -> ../../../advisories/GHSA-fw5c-7phr-3p5c
+github.com/octo-org/beta/needs/
+github.com/octo-org/beta/needs/cve/
+github.com/octo-org/beta/needs/cve/GHSA-4527-ph6f-8qr3 -> ../../advisories/GHSA-4527-ph6f-8qr3
+github.com/octo-org/beta/needs/cve/GHSA-6vgh-cmgh-2f89 -> ../../advisories/GHSA-6vgh-cmgh-2f89
+github.com/octo-org/beta/needs/cve/GHSA-w9jv-8h27-49rv -> ../../advisories/GHSA-w9jv-8h27-49rv
+github.com/octo-org/beta/needs/cve/GHSA-xrvg-hjm8-q6m4 -> ../../advisories/GHSA-xrvg-hjm8-q6m4
+github.com/octo-org/beta/needs/cwe/
+github.com/octo-org/beta/needs/cwe/GHSA-6vgh-cmgh-2f89 -> ../../advisories/GHSA-6vgh-cmgh-2f89
+github.com/octo-org/beta/needs/cwe/GHSA-cfwq-2mwq-cm89 -> ../../advisories/GHSA-cfwq-2mwq-cm89
+github.com/octo-org/beta/needs/cwe/GHSA-j78x-cm4x-j38h -> ../../advisories/GHSA-j78x-cm4x-j38h
+github.com/octo-org/beta/needs/package/
+github.com/octo-org/beta/needs/package/GHSA-96m4-hj7p-hrm8 -> ../../advisories/GHSA-96m4-hj7p-hrm8
+github.com/octo-org/beta/needs/package/GHSA-cfwq-2mwq-cm89 -> ../../advisories/GHSA-cfwq-2mwq-cm89
+github.com/octo-org/beta/needs/package/GHSA-fw5c-7phr-3p5c -> ../../advisories/GHSA-fw5c-7phr-3p5c
+github.com/octo-org/beta/needs/package/GHSA-v8x2-fgx6-v45r -> ../../advisories/GHSA-v8x2-fgx6-v45r
+github.com/octo-org/beta/needs/package/GHSA-wq6m-phj7-p5rv -> ../../advisories/GHSA-wq6m-phj7-p5rv
+github.com/octo-org/beta/needs/patch/
+github.com/octo-org/beta/needs/patch/GHSA-j78x-cm4x-j38h -> ../../advisories/GHSA-j78x-cm4x-j38h
+github.com/octo-org/beta/needs/patch/GHSA-mghj-vpq2-fw5j -> ../../advisories/GHSA-mghj-vpq2-fw5j
+github.com/octo-org/beta/needs/patch/GHSA-v8x2-fgx6-v45r -> ../../advisories/GHSA-v8x2-fgx6-v45r
+github.com/octo-org/beta/needs/patch/GHSA-w9jv-8h27-49rv -> ../../advisories/GHSA-w9jv-8h27-49rv
+github.com/octo-org/beta/needs/patch/GHSA-wq6m-phj7-p5rv -> ../../advisories/GHSA-wq6m-phj7-p5rv
+github.com/octo-org/beta/needs/patch/GHSA-xrvg-hjm8-q6m4 -> ../../advisories/GHSA-xrvg-hjm8-q6m4
+github.com/octo-org/beta/needs/severity/
+github.com/octo-org/beta/needs/severity/GHSA-j78x-cm4x-j38h -> ../../advisories/GHSA-j78x-cm4x-j38h
+github.com/octo-org/beta/needs/severity/GHSA-mghj-vpq2-fw5j -> ../../advisories/GHSA-mghj-vpq2-fw5j
+github.com/octo-org/beta/stale/
+github.com/octo-org/beta/stale/triage-30d/
+github.com/octo-org/beta/stale/triage-30d/GHSA-96m4-hj7p-hrm8 -> ../../advisories/GHSA-96m4-hj7p-hrm8
+github.com/octo-org/beta/stale/triage-30d/GHSA-cfwq-2mwq-cm89 -> ../../advisories/GHSA-cfwq-2mwq-cm89
+github.com/solo/
+github.com/solo/gamma/
+github.com/solo/gamma/by-cve/
+github.com/solo/gamma/by-cve/CVE-2026-05000 -> ../advisories/GHSA-7p5c-vgq2-f4hj
+github.com/solo/gamma/by-cve/CVE-2026-05003 -> ../advisories/GHSA-ph6m-8h2f-whcv
+github.com/solo/gamma/by-cve/CVE-2026-05006 -> ../advisories/GHSA-xc7w-qj7p-h238
+github.com/solo/gamma/by-cve/CVE-2026-05009 -> ../advisories/GHSA-c38x-2fg5-2fwh
+github.com/solo/gamma/by-cve/CVE-2026-09999 -> ../advisories/GHSA-6fwq-jf4x-j3wh
+github.com/solo/gamma/by-cve/CVE-2026-09999_GHSA-fghr-fg56-v8hj -> ../advisories/GHSA-fghr-fg56-v8hj
+github.com/solo/gamma/by-person/
+github.com/solo/gamma/by-person/alice/
+github.com/solo/gamma/by-person/alice/reporter/
+github.com/solo/gamma/by-person/alice/reporter/GHSA-7p5c-vgq2-f4hj -> ../../../advisories/GHSA-7p5c-vgq2-f4hj
+github.com/solo/gamma/by-person/alice/reporter/GHSA-fghr-fg56-v8hj -> ../../../advisories/GHSA-fghr-fg56-v8hj
+github.com/solo/gamma/by-person/alice/reporter/GHSA-m4x2-3g9c-7ghr -> ../../../advisories/GHSA-m4x2-3g9c-7ghr
+github.com/solo/gamma/by-person/bob/
+github.com/solo/gamma/by-person/bob/collaborator/
+github.com/solo/gamma/by-person/bob/collaborator/GHSA-7p5c-vgq2-f4hj -> ../../../advisories/GHSA-7p5c-vgq2-f4hj
+github.com/solo/gamma/by-person/bob/collaborator/GHSA-fghr-fg56-v8hj -> ../../../advisories/GHSA-fghr-fg56-v8hj
+github.com/solo/gamma/by-person/bob/collaborator/GHSA-m4x2-3g9c-7ghr -> ../../../advisories/GHSA-m4x2-3g9c-7ghr
+github.com/solo/gamma/by-person/bob/finder/
+github.com/solo/gamma/by-person/bob/finder/GHSA-2mgh-2fwq-6vw9 -> ../../../advisories/GHSA-2mgh-2fwq-6vw9
+github.com/solo/gamma/by-person/bob/finder/GHSA-6fwq-jf4x-j3wh -> ../../../advisories/GHSA-6fwq-jf4x-j3wh
+github.com/solo/gamma/by-person/bob/finder/GHSA-c38x-2fg5-2fwh -> ../../../advisories/GHSA-c38x-2fg5-2fwh
+github.com/solo/gamma/by-person/carol/
+github.com/solo/gamma/by-person/carol/coordinator/
+github.com/solo/gamma/by-person/carol/coordinator/GHSA-52m4-5cfw-q638 -> ../../../advisories/GHSA-52m4-5cfw-q638
+github.com/solo/gamma/by-person/carol/coordinator/GHSA-qjvg-5jvp-5j34 -> ../../../advisories/GHSA-qjvg-5jvp-5j34
+github.com/solo/gamma/by-person/carol/coordinator/GHSA-xc7w-qj7p-h238 -> ../../../advisories/GHSA-xc7w-qj7p-h238
+github.com/solo/gamma/by-person/dave.example/
+github.com/solo/gamma/by-person/dave.example/collaborator/
+github.com/solo/gamma/by-person/dave.example/collaborator/GHSA-52m4-5cfw-q638 -> ../../../advisories/GHSA-52m4-5cfw-q638
+github.com/solo/gamma/by-person/dave.example/collaborator/GHSA-qjvg-5jvp-5j34 -> ../../../advisories/GHSA-qjvg-5jvp-5j34
+github.com/solo/gamma/by-person/dave.example/collaborator/GHSA-xc7w-qj7p-h238 -> ../../../advisories/GHSA-xc7w-qj7p-h238
+github.com/solo/gamma/by-person/dave.example/remediation_developer/
+github.com/solo/gamma/by-person/dave.example/remediation_developer/GHSA-p9jv-wh6m-8qc3 -> ../../../advisories/GHSA-p9jv-wh6m-8qc3
+github.com/solo/gamma/by-person/dave.example/remediation_developer/GHSA-ph6m-8h2f-whcv -> ../../../advisories/GHSA-ph6m-8h2f-whcv
+github.com/solo/gamma/by-person/dave.example/remediation_developer/GHSA-wx27-8hjv-pxc3 -> ../../../advisories/GHSA-wx27-8hjv-pxc3
+github.com/solo/gamma/by-severity/
+github.com/solo/gamma/by-severity/_none/
+github.com/solo/gamma/by-severity/_none/GHSA-c38x-2fg5-2fwh -> ../../advisories/GHSA-c38x-2fg5-2fwh
+github.com/solo/gamma/by-severity/_none/GHSA-fghr-fg56-v8hj -> ../../advisories/GHSA-fghr-fg56-v8hj
+github.com/solo/gamma/by-severity/critical/
+github.com/solo/gamma/by-severity/critical/GHSA-52m4-5cfw-q638 -> ../../advisories/GHSA-52m4-5cfw-q638
+github.com/solo/gamma/by-severity/critical/GHSA-6fwq-jf4x-j3wh -> ../../advisories/GHSA-6fwq-jf4x-j3wh
+github.com/solo/gamma/by-severity/critical/GHSA-7p5c-vgq2-f4hj -> ../../advisories/GHSA-7p5c-vgq2-f4hj
+github.com/solo/gamma/by-severity/high/
+github.com/solo/gamma/by-severity/high/GHSA-2mgh-2fwq-6vw9 -> ../../advisories/GHSA-2mgh-2fwq-6vw9
+github.com/solo/gamma/by-severity/high/GHSA-wx27-8hjv-pxc3 -> ../../advisories/GHSA-wx27-8hjv-pxc3
+github.com/solo/gamma/by-severity/high/GHSA-xc7w-qj7p-h238 -> ../../advisories/GHSA-xc7w-qj7p-h238
+github.com/solo/gamma/by-severity/low/
+github.com/solo/gamma/by-severity/low/GHSA-m4x2-3g9c-7ghr -> ../../advisories/GHSA-m4x2-3g9c-7ghr
+github.com/solo/gamma/by-severity/low/GHSA-ph6m-8h2f-whcv -> ../../advisories/GHSA-ph6m-8h2f-whcv
+github.com/solo/gamma/by-severity/medium/
+github.com/solo/gamma/by-severity/medium/GHSA-p9jv-wh6m-8qc3 -> ../../advisories/GHSA-p9jv-wh6m-8qc3
+github.com/solo/gamma/by-severity/medium/GHSA-qjvg-5jvp-5j34 -> ../../advisories/GHSA-qjvg-5jvp-5j34
+github.com/solo/gamma/by-state/
+github.com/solo/gamma/by-state/closed/
+github.com/solo/gamma/by-state/closed/GHSA-m4x2-3g9c-7ghr -> ../../advisories/GHSA-m4x2-3g9c-7ghr
+github.com/solo/gamma/by-state/closed/GHSA-ph6m-8h2f-whcv -> ../../advisories/GHSA-ph6m-8h2f-whcv
+github.com/solo/gamma/by-state/draft/
+github.com/solo/gamma/by-state/draft/GHSA-2mgh-2fwq-6vw9 -> ../../advisories/GHSA-2mgh-2fwq-6vw9
+github.com/solo/gamma/by-state/draft/GHSA-wx27-8hjv-pxc3 -> ../../advisories/GHSA-wx27-8hjv-pxc3
+github.com/solo/gamma/by-state/draft/GHSA-xc7w-qj7p-h238 -> ../../advisories/GHSA-xc7w-qj7p-h238
+github.com/solo/gamma/by-state/published/
+github.com/solo/gamma/by-state/published/GHSA-p9jv-wh6m-8qc3 -> ../../advisories/GHSA-p9jv-wh6m-8qc3
+github.com/solo/gamma/by-state/published/GHSA-qjvg-5jvp-5j34 -> ../../advisories/GHSA-qjvg-5jvp-5j34
+github.com/solo/gamma/by-state/triage/
+github.com/solo/gamma/by-state/triage/GHSA-52m4-5cfw-q638 -> ../../advisories/GHSA-52m4-5cfw-q638
+github.com/solo/gamma/by-state/triage/GHSA-6fwq-jf4x-j3wh -> ../../advisories/GHSA-6fwq-jf4x-j3wh
+github.com/solo/gamma/by-state/triage/GHSA-7p5c-vgq2-f4hj -> ../../advisories/GHSA-7p5c-vgq2-f4hj
+github.com/solo/gamma/by-state/withdrawn/
+github.com/solo/gamma/by-state/withdrawn/GHSA-c38x-2fg5-2fwh -> ../../advisories/GHSA-c38x-2fg5-2fwh
+github.com/solo/gamma/by-state/withdrawn/GHSA-fghr-fg56-v8hj -> ../../advisories/GHSA-fghr-fg56-v8hj
+github.com/solo/gamma/by-year/
+github.com/solo/gamma/by-year/2026/
+github.com/solo/gamma/by-year/2026/02/
+github.com/solo/gamma/by-year/2026/02/GHSA-52m4-5cfw-q638 -> ../../../advisories/GHSA-52m4-5cfw-q638
+github.com/solo/gamma/by-year/2026/02/GHSA-wx27-8hjv-pxc3 -> ../../../advisories/GHSA-wx27-8hjv-pxc3
+github.com/solo/gamma/by-year/2026/03/
+github.com/solo/gamma/by-year/2026/03/GHSA-c38x-2fg5-2fwh -> ../../../advisories/GHSA-c38x-2fg5-2fwh
+github.com/solo/gamma/by-year/2026/03/GHSA-m4x2-3g9c-7ghr -> ../../../advisories/GHSA-m4x2-3g9c-7ghr
+github.com/solo/gamma/by-year/2026/03/GHSA-p9jv-wh6m-8qc3 -> ../../../advisories/GHSA-p9jv-wh6m-8qc3
+github.com/solo/gamma/by-year/2026/04/
+github.com/solo/gamma/by-year/2026/04/GHSA-6fwq-jf4x-j3wh -> ../../../advisories/GHSA-6fwq-jf4x-j3wh
+github.com/solo/gamma/by-year/2026/04/GHSA-xc7w-qj7p-h238 -> ../../../advisories/GHSA-xc7w-qj7p-h238
+github.com/solo/gamma/by-year/2026/05/
+github.com/solo/gamma/by-year/2026/05/GHSA-fghr-fg56-v8hj -> ../../../advisories/GHSA-fghr-fg56-v8hj
+github.com/solo/gamma/by-year/2026/05/GHSA-ph6m-8h2f-whcv -> ../../../advisories/GHSA-ph6m-8h2f-whcv
+github.com/solo/gamma/by-year/2026/05/GHSA-qjvg-5jvp-5j34 -> ../../../advisories/GHSA-qjvg-5jvp-5j34
+github.com/solo/gamma/by-year/2026/06/
+github.com/solo/gamma/by-year/2026/06/GHSA-2mgh-2fwq-6vw9 -> ../../../advisories/GHSA-2mgh-2fwq-6vw9
+github.com/solo/gamma/by-year/2026/06/GHSA-7p5c-vgq2-f4hj -> ../../../advisories/GHSA-7p5c-vgq2-f4hj
+github.com/solo/gamma/needs/
+github.com/solo/gamma/needs/cve/
+github.com/solo/gamma/needs/cve/GHSA-2mgh-2fwq-6vw9 -> ../../advisories/GHSA-2mgh-2fwq-6vw9
+github.com/solo/gamma/needs/cve/GHSA-p9jv-wh6m-8qc3 -> ../../advisories/GHSA-p9jv-wh6m-8qc3
+github.com/solo/gamma/needs/cve/GHSA-qjvg-5jvp-5j34 -> ../../advisories/GHSA-qjvg-5jvp-5j34
+github.com/solo/gamma/needs/cve/GHSA-wx27-8hjv-pxc3 -> ../../advisories/GHSA-wx27-8hjv-pxc3
+github.com/solo/gamma/needs/cwe/
+github.com/solo/gamma/needs/cwe/GHSA-2mgh-2fwq-6vw9 -> ../../advisories/GHSA-2mgh-2fwq-6vw9
+github.com/solo/gamma/needs/cwe/GHSA-6fwq-jf4x-j3wh -> ../../advisories/GHSA-6fwq-jf4x-j3wh
+github.com/solo/gamma/needs/cwe/GHSA-c38x-2fg5-2fwh -> ../../advisories/GHSA-c38x-2fg5-2fwh
+github.com/solo/gamma/needs/package/
+github.com/solo/gamma/needs/package/GHSA-52m4-5cfw-q638 -> ../../advisories/GHSA-52m4-5cfw-q638
+github.com/solo/gamma/needs/package/GHSA-6fwq-jf4x-j3wh -> ../../advisories/GHSA-6fwq-jf4x-j3wh
+github.com/solo/gamma/needs/package/GHSA-7p5c-vgq2-f4hj -> ../../advisories/GHSA-7p5c-vgq2-f4hj
+github.com/solo/gamma/needs/package/GHSA-m4x2-3g9c-7ghr -> ../../advisories/GHSA-m4x2-3g9c-7ghr
+github.com/solo/gamma/needs/package/GHSA-ph6m-8h2f-whcv -> ../../advisories/GHSA-ph6m-8h2f-whcv
+github.com/solo/gamma/needs/patch/
+github.com/solo/gamma/needs/patch/GHSA-c38x-2fg5-2fwh -> ../../advisories/GHSA-c38x-2fg5-2fwh
+github.com/solo/gamma/needs/patch/GHSA-fghr-fg56-v8hj -> ../../advisories/GHSA-fghr-fg56-v8hj
+github.com/solo/gamma/needs/patch/GHSA-m4x2-3g9c-7ghr -> ../../advisories/GHSA-m4x2-3g9c-7ghr
+github.com/solo/gamma/needs/patch/GHSA-p9jv-wh6m-8qc3 -> ../../advisories/GHSA-p9jv-wh6m-8qc3
+github.com/solo/gamma/needs/patch/GHSA-ph6m-8h2f-whcv -> ../../advisories/GHSA-ph6m-8h2f-whcv
+github.com/solo/gamma/needs/patch/GHSA-qjvg-5jvp-5j34 -> ../../advisories/GHSA-qjvg-5jvp-5j34
+github.com/solo/gamma/needs/severity/
+github.com/solo/gamma/needs/severity/GHSA-c38x-2fg5-2fwh -> ../../advisories/GHSA-c38x-2fg5-2fwh
+github.com/solo/gamma/needs/severity/GHSA-fghr-fg56-v8hj -> ../../advisories/GHSA-fghr-fg56-v8hj
+github.com/solo/gamma/stale/
+github.com/solo/gamma/stale/triage-30d/
+github.com/solo/gamma/stale/triage-30d/GHSA-52m4-5cfw-q638 -> ../../advisories/GHSA-52m4-5cfw-q638
+github.com/solo/gamma/stale/triage-30d/GHSA-6fwq-jf4x-j3wh -> ../../advisories/GHSA-6fwq-jf4x-j3wh

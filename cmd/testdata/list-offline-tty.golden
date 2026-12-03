@@ -1,0 +1,14 @@
+$ gh securityx list --offline
+
+Showing 8 advisories in octo/demo
+
+ID                   STATE      SEVERITY  SUMMARY                         UPDATED
+GHSA-fwq2-38hj-7wq6  triage     critical  Synthetic issue 0 in octo/demo  about 1 month ago
+GHSA-6v45-67p9-2m4x  draft      high      Synthetic issue 1 in octo/demo  about 1 month ago
+GHSA-5rf4-9cm8-xcfp  published  medium    Synthetic issue 2 in octo/demo  about 1 month ago
+GHSA-wqr7-g9r3-p9jf  closed     low       Synthetic issue 3 in octo/demo  about 2 months ago
+GHSA-mp56-m8qr-f4x6  withdrawn            Synthetic issue 4 in octo/demo  about 2 months ago
+GHSA-cmg9-r7wh-cv4x  triage     critical  Synthetic issue 5 in octo/demo  about 2 months ago
+GHSA-5cvg-xc38-5rfp  draft      high      Synthetic issue 6 in octo/demo  about 3 months ago
+GHSA-496f-4927-4hjm  published  medium    Synthetic issue 7 in octo/demo  about 3 months ago
+--- stderr

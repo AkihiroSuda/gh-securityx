@@ -1,0 +1,40 @@
+$ gh securityx view --help
+Display the summary, metadata and description of a repository security
+advisory. On a terminal the description is rendered; otherwise the
+advisory is printed as Markdown with YAML front matter.
+
+With --offline the advisory is read from the local mirror.
+
+USAGE
+  gh securityx view {<ghsa-id> | <url>} [flags]
+
+FLAGS
+  -c, --comments[=true|false]    View advisory comments
+      --dir string               Mirror root (default: $GH_SECURITYX_DIR, $XDG_DATA_HOME/gh-securityx or ~/.local/share/gh-securityx)
+  -q, --jq expression            Filter JSON output using a jq expression
+      --json fields              Output JSON with the specified fields
+      --offline[=true|false]     Read from the local mirror instead of the API
+  -R, --repo [HOST/]OWNER/REPO   Select another repository using the [HOST/]OWNER/REPO format
+  -t, --template string          Format JSON output using a Go template; see "gh help formatting"
+  -w, --web[=true|false]         Open the advisory in the browser
+
+INHERITED FLAGS
+  --help[=true|false]   Show help for command
+
+JSON FIELDS
+  author, closed_at, collaborating_teams, collaborating_users, comment_count,
+  comments, created_at, credits, credits_detailed, cve_id, cvss,
+  cvss_severities, cwe_ids, cwes, description, ghsa_id, html_url, identifiers,
+  local_path, private_fork, published_at, publisher, repo, severity, state,
+  submission, summary, updated_at, url, vulnerabilities, withdrawn_at
+
+EXAMPLES
+  $ gh securityx view GHSA-xxxx-xxxx-xxxx
+  $ gh securityx view https://github.com/OWNER/REPO/security/advisories/GHSA-xxxx-xxxx-xxxx --comments
+  $ gh securityx view GHSA-xxxx-xxxx-xxxx --offline --json summary,comments
+
+LEARN MORE
+  Read about output formatting with `gh help formatting`.
+  Learn about exit codes using `gh help exit-codes`.
+  Mirror layout and security notes: https://github.com/AkihiroSuda/gh-securityx#readme
+--- stderr

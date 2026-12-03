@@ -1,0 +1,6 @@
+$ gh securityx sync
+✓ Synced octo/demo: 8 new, 0 updated, 2 new comments, 0 gone (<DURATION>)
+✓ Rebuilt views in <ROOT>
+--- stderr
+Listing advisories of octo/demo…
+Rebuilding views…

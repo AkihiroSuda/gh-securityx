@@ -1,0 +1,50 @@
+$ gh securityx list --help
+List the repository security advisories of a repository or organization.
+
+By default the list comes from the GitHub API. With --offline it comes from
+the local mirror that "gh securityx sync" maintains.
+
+For more information about output formatting flags, see "gh help formatting".
+
+USAGE
+  gh securityx list [flags]
+
+ALIASES
+  gh securityx ls
+
+FLAGS
+      --dir string               Mirror root (default: $GH_SECURITYX_DIR, $XDG_DATA_HOME/gh-securityx or ~/.local/share/gh-securityx)
+  -q, --jq expression            Filter JSON output using a jq expression
+      --json fields              Output JSON with the specified fields
+  -L, --limit int                Maximum number of advisories to fetch (default 30)
+      --offline[=true|false]     Read from the local mirror instead of the API
+      --org organization         List the advisories of every repository in an organization
+  -R, --repo [HOST/]OWNER/REPO   Select another repository using the [HOST/]OWNER/REPO format
+  -S, --search query             Search summary and description for a query (substring match)
+      --severity strings         Filter by severity: {critical|high|medium|low|none}
+  -s, --state strings            Filter by state: {triage|draft|published|closed|withdrawn|all} (default all)
+  -t, --template string          Format JSON output using a Go template; see "gh help formatting"
+  -w, --web[=true|false]         List advisories in the web browser
+
+INHERITED FLAGS
+  --help[=true|false]   Show help for command
+
+JSON FIELDS
+  author, closed_at, collaborating_teams, collaborating_users, comment_count,
+  created_at, credits, credits_detailed, cve_id, cvss, cvss_severities, cwe_ids,
+  cwes, description, ghsa_id, html_url, identifiers, local_path, private_fork,
+  published_at, publisher, repo, severity, state, submission, summary,
+  updated_at, url, vulnerabilities, withdrawn_at
+
+EXAMPLES
+  $ gh securityx list
+  $ gh securityx list --state triage,draft
+  $ gh securityx list --org my-org --severity critical,high
+  $ gh securityx list --offline --search "path traversal"
+  $ gh securityx list --json ghsa_id,summary --jq '.[].ghsa_id'
+
+LEARN MORE
+  Read about output formatting with `gh help formatting`.
+  Learn about exit codes using `gh help exit-codes`.
+  Mirror layout and security notes: https://github.com/AkihiroSuda/gh-securityx#readme
+--- stderr

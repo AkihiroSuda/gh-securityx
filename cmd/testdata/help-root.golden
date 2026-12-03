@@ -1,0 +1,39 @@
+$ gh securityx --help
+Mirror a project's repository security advisories (GHSAs), including their
+comments, into a local directory with browsable symlink views, and list or
+view them online or offline.
+
+This is an unofficial extension, not made, endorsed or supported by GitHub.
+
+gh securityx never modifies anything on GitHub: it only sends GET requests.
+
+USAGE
+  gh securityx <command> [flags]
+
+COMMANDS
+  list:    List repository security advisories
+  status:  Show the state of the local mirror
+  sync:    Mirror repository security advisories into a local directory
+  view:    View a repository security advisory
+
+FLAGS
+  --help[=true|false]      Show help for command
+  --version[=true|false]   Show the gh securityx version
+
+EXAMPLES
+  $ gh securityx sync
+  $ gh securityx list --state triage
+  $ gh securityx view GHSA-xxxx-xxxx-xxxx --comments
+  $ gh securityx status
+
+  # De-duplicate reports with an AI assistant such as Claude Code
+  $ gh securityx sync -R owner/repo
+  $ cd ~/.local/share/gh-securityx
+  $ claude "In github.com/owner/repo, group the reports in by-state/triage that describe the same vulnerability, and explain why."
+
+LEARN MORE
+  Use `gh securityx <command> --help` for more information about a command.
+  Read about output formatting with `gh help formatting`.
+  Learn about exit codes using `gh help exit-codes`.
+  Mirror layout and security notes: https://github.com/AkihiroSuda/gh-securityx#readme
+--- stderr

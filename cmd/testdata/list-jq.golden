@@ -1,0 +1,4 @@
+$ gh securityx list --json ghsa_id,state --jq .[] | select(.state == "published") | .ghsa_id
+GHSA-5rf4-9cm8-xcfp
+GHSA-496f-4927-4hjm
+--- stderr

@@ -1,0 +1,3 @@
+$ gh securityx view 123
+--- stderr
+invalid advisory "123": expected a GHSA ID or an advisory URL

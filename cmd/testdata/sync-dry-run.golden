@@ -1,0 +1,12 @@
+$ gh securityx sync --dry-run
+✓ Would sync octo/demo: 8 new, 0 updated, 2 new comments, 0 gone (<DURATION>)
+  new      GHSA-496f-4927-4hjm octo/demo
+  new      GHSA-5cvg-xc38-5rfp octo/demo
+  new      GHSA-5rf4-9cm8-xcfp octo/demo
+  new      GHSA-6v45-67p9-2m4x octo/demo
+  new      GHSA-cmg9-r7wh-cv4x octo/demo
+  new      GHSA-fwq2-38hj-7wq6 octo/demo
+  new      GHSA-mp56-m8qr-f4x6 octo/demo
+  new      GHSA-wqr7-g9r3-p9jf octo/demo
+--- stderr
+Listing advisories of octo/demo…

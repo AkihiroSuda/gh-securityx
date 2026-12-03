@@ -1,0 +1,48 @@
+$ gh securityx sync --help
+Mirror the repository security advisories of one or more repositories or
+organizations, including their comments, into the local mirror.
+
+The sync is incremental: listings are requested with the ETag of the last
+sync, and only changed advisories are written. Comments of advisories that
+are not closed are re-checked once the last check is older than
+--comments-max-age. Advisories that are no longer visible upstream are
+moved to _gone/ (or deleted, with --prune).
+
+Targets come from -R and --org, then from the "repos" and "orgs" lists of
+config.yml in the mirror root, then from the current repository.
+
+USAGE
+  gh securityx sync [flags]
+
+FLAGS
+      --comments-max-age duration   Re-check comments of unchanged, non-closed advisories older than this (default 24h0m0s)
+      --concurrency int             Number of parallel requests (default 4)
+      --dir string                  Mirror root (default: $GH_SECURITYX_DIR, $XDG_DATA_HOME/gh-securityx or ~/.local/share/gh-securityx)
+      --dry-run[=true|false]        Report what would change; write nothing
+      --full[=true|false]           Ignore cached state and re-fetch everything
+  -q, --jq expression               Filter JSON output using a jq expression
+      --json fields                 Output JSON with the specified fields
+      --link-mode string            How views refer to advisories: {symlink|copy|index} (default "symlink")
+      --no-views[=true|false]       Skip rebuilding the symlink views
+      --org organization            Sync every repository advisory of an organization (repeatable)
+      --prune[=true|false]          Delete advisories no longer visible upstream (default: move them to _gone/)
+  -R, --repo [HOST/]OWNER/REPO      Repository to sync, in the [HOST/]OWNER/REPO format (repeatable; default: current repo)
+  -s, --state strings               States to sync: {triage|draft|published|closed|withdrawn|all} (default all)
+  -t, --template string             Format JSON output using a Go template; see "gh help formatting"
+
+INHERITED FLAGS
+  --help[=true|false]   Show help for command
+
+JSON FIELDS
+  change, ghsa_id, local_path, repo, state
+
+EXAMPLES
+  $ gh securityx sync
+  $ gh securityx sync --org my-org
+  $ gh securityx sync -R owner/repo --dry-run --json ghsa_id,change
+
+LEARN MORE
+  Read about output formatting with `gh help formatting`.
+  Learn about exit codes using `gh help exit-codes`.
+  Mirror layout and security notes: https://github.com/AkihiroSuda/gh-securityx#readme
+--- stderr

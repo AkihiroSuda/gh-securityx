@@ -1,0 +1,3 @@
+$ gh securityx list --severity critical,none -S ISSUE 5
+GHSA-cmg9-r7wh-cv4x	triage	critical	Synthetic issue 5 in octo/demo	2026-04-21T18:00:00Z
+--- stderr

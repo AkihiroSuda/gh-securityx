@@ -17,7 +17,7 @@ const alphabet = "23456789cfghjmpqrvwx"
 // ID returns a deterministic synthetic GHSA ID.
 func ID(seed int) string {
 	b := make([]byte, 12)
-	x := uint32(seed*2654435761 + 12345)
+	x := uint32(seed)*2654435761 + 12345
 	for i := range b {
 		b[i] = alphabet[x%uint32(len(alphabet))]
 		x = x*1103515245 + 12345

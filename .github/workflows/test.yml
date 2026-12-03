@@ -31,6 +31,33 @@ jobs:
       - run: go vet ./...
       - run: go test -race ./...
 
+  # The release builds 32-bit binaries, where int is 32 bits wide and
+  # constant expressions can overflow it.
+  test-32bit:
+    name: test (32-bit)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+      - name: go vet (32-bit targets)
+        run: |
+          for target in linux/386 linux/arm windows/386 freebsd/386 freebsd/arm; do
+            echo "::group::$target"
+            GOOS="${target%/*}" GOARCH="${target#*/}" go vet ./...
+            echo "::endgroup::"
+          done
+      # linux/386 binaries run natively on the amd64 runner. The race detector
+      # does not support 386.
+      - run: go test ./...
+        env:
+          GOARCH: "386"
+
   golangci-lint:
     name: golangci-lint (${{ matrix.goos }})
     strategy:

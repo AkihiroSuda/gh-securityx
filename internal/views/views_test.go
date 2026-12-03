@@ -112,6 +112,8 @@ func checkGolden(t *testing.T, name, got string) {
 	if err != nil {
 		t.Fatalf("%v (run `go test ./internal/views -update`)", err)
 	}
+	// Tolerate a checkout that converted the golden file to CRLF.
+	want = []byte(strings.ReplaceAll(string(want), "\r\n", "\n"))
 	if got != string(want) {
 		t.Fatalf("view tree differs from %s (run `go test ./internal/views -update` to accept):\n%s", golden, diff(string(want), got))
 	}

@@ -303,7 +303,7 @@ func writeLeaf(root, tmp, leaf string, links []plannedLink, mode string) error {
 			if err != nil {
 				return err
 			}
-			if err := os.Symlink(rel, filepath.Join(dir, l.name)); err != nil {
+			if err := symlinkDir(rel, filepath.Join(dir, l.name)); err != nil {
 				return err
 			}
 		}

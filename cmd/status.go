@@ -265,8 +265,9 @@ func roles(a *ghsa.Advisory, login string) []string {
 }
 
 func humanDays(d time.Duration) string {
-	days := int(d / (24 * time.Hour))
-	if days*24*int(time.Hour) == int(d) && days > 0 {
+	const day = 24 * time.Hour
+	if d > 0 && d%day == 0 {
+		days := int(d / day)
 		return text.Pluralize(days, "day")
 	}
 	return d.String()
